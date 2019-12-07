@@ -2,7 +2,8 @@
 Lumens IP Camera Control is an open source software project designed to control multiple Lumens IP cameras in a live event broadcast-type setting.  The camera operator can view live, low-latency images from the cameras and control both the PTZ options as well as all other functions of all cameras from a single interface.  PTZ camera control functions can be controlled with a mouse, the keyboard, or a USB game controller.  Camera preferences for different cameras and venues can be saved and recalled for later use.  
 
 ## Advantages of IP Control vs Serial
+IP camera control allows use of existing Ethernet networks in a building to control the cameras, and allows operators to get a live low-latency video view of each camera on the operator's computer.  Each camera has a separate, dedicated control wire, instead of all cameras daisy-chained in serial (like Christmas lights).  This means that if one camera control wire is damaged or unplugged during a broadcast, control of only the one camera is lost instead of all cameras.
 
 ## Lumens HTTP control vs the Lumens C++ SDK API
-
+Lumens provides a C++ SDK API that allows full control of all functions of the Lumens cameras.  There is limited documentation and examples.  The Lumens IP cameras themselves run a webserver on each camera that also controls most of the functions of the camera.  Control of the camera is made by sending HTTP GET requests with the appropriate parameters to various htm files.  The only function that does not seem to be available through the on-board HTTP control is pan, tilt, and zoom speed.  The permanently set speed from the HTTP console is slow, but reasonable for most applications.  The speed of recalling presets is still set at maximum.  This means that once presets are established, a user can recall camera presets at maximum speed, and can make further fine PTZ adjustments at the slowest speed using additional HTTP commands. 
 ## Lumens HTTP Control Documentation
