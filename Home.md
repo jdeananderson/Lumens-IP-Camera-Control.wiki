@@ -12,9 +12,10 @@ This project was implemented using Lumens HTTP Controls rather than the C++ SDK 
 ## What is Lumens HTTP Control, and where is the documentation?
 Control of a Lumens IP camera through HTTP is made by sending GET requests with the appropriate parameters to various htm files contained in the camera firmware.  This is similar to the relatively standard HTTP CGI commands available on several popular PTZ cameras today, with a few exceptions:
 
-1. Lumens cameras have their own completely different set of commands
-2. Not all functions of the camera are available through HTTP control
-3. Lumens does not provide documentation on use of their HTTP interface
+* Lumens cameras have their own completely different set of commands
+* Not all functions of the camera are available through HTTP control
+* Lumens does not provide documentation on use of their HTTP interface
+
 
  , but do not use the same CGI The only camera function that does not seem to be available through the on-board HTTP control is pan, tilt, and zoom (PTZ) speeds.  The permanently set speeds used for HTTP control is slow, but reasonable for making fine adjustments during a broadcast, or creating presets.  The speed of recalling presets through HTTP access is set at maximum.  This means that once presets are established, a user can conveniently recall camera presets at maximum speed, and can still make fine PTZ adjustments at the slowest speed using the mouse, keyboard, or game controller.  This seems to be a reasonable workflow for live broadcast environments and is not a reason to be concerned about not having control of PTZ speeds.
 
