@@ -4,10 +4,10 @@ Lumens IP Camera Control is an open source software project designed to control 
 ## Advantages of IP Control vs Serial
 IP camera control allows use of existing Ethernet networks in a building to control the cameras, and allows operators to get a live low-latency video view of each camera on the operator's computer.  Each camera has a separate, dedicated control wire, instead of all cameras daisy-chained in serial (like Christmas lights).  This means that if one camera control wire is damaged or unplugged during a broadcast, control of only the one camera is lost instead of all cameras.
 
-## Lumens HTTP control vs the Lumens C++ SDK API
+## Lumens HTTP Control vs the Lumens C++ SDK API
 Lumens does provide a C++ SDK API that allows full control of all functions of their IP Lumens cameras.  There is some  documentation and examples provided.  This open source project does NOT use this Lumens C++ SDK API.  Instead, this project uses HTTP calls to each camera's on-board webserver; the same web calls that are used when logging into the internal camera website to change settings, or use "Live View", etc.
 
-## What is Lumens HTTP control, and where is the documentation?
+## What is Lumens HTTP Control, and where is the documentation?
 Control of a Lumens IP camera through HTTP is made by sending GET requests with the appropriate parameters to various htm files contained in the camera firmware.  This is similar to the relatively standard HTTP CGI commands available on several popular PTZ cameras today, with a few exceptions:
 
 1. Lumens cameras have their own completely different set of commands
