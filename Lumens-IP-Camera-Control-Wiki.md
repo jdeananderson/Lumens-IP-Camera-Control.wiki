@@ -1,5 +1,4 @@
-# Lumens IP Camera Control Wiki
-
+## What is Lumens IP Camera Control
 
 ## Advantages of IP Control vs Serial
 
