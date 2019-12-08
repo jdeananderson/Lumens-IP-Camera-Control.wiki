@@ -10,4 +10,3 @@
 ### Contrast
 ### Saturation
 ### Sharpness
-## Audio Settings
