@@ -28,93 +28,14 @@ Notes:
 Changes the zoom level of the camera lens
 
 
-<table>
-  <tr>
-   <td><strong>Function</strong>
-   </td>
-   <td><strong>Command</strong>
-   </td>
-   <td><strong>Variable</strong>
-   </td>
-   <td><strong>Values</strong>
-   </td>
-   <td><strong>Comments</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>Zoom
-   </td>
-   <td>http://[camera ip]/vb.htm?[action]=[zoomposition]&_=[UTS]
-   </td>
-   <td>[camera ip]
-   </td>
-   <td>Camera’s current ip
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>[UTS]
-   </td>
-   <td>Current Unix time stamp
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>[action]
-   </td>
-   <td>zoompositionfromindex
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>[zoomposition]
-   </td>
-   <td>1
-   </td>
-   <td>Lowest zoom position
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>...
-   </td>
-   <td>Ranges from 1 to 37
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>37
-   </td>
-   <td>Highest zoom position
-   </td>
-  </tr>
-</table>
-
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Zoom | http://[camera ip]/vb.htm?[action]=[zoomposition]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [action] | zoompositionfromindex |  |
+|   |  | [zoomposition] | 1 | Lowest zoom position |
+|   |  |  | ... | Ranges from 1 to 37 |
+|   |  |  | 37 | Highest zoom position |
 
 Notes:
 
