@@ -9,14 +9,14 @@ Moves the camera up, down, left, and right
 | <sub> Pan & Tilt </sub>|<sub> http://[camera ip]/vb.htm?[action]=1&_=[UTS] </sub>|<sub> [camera ip] </sub>|<sub> Camera’s current ip </sub>|  |
 |   |  |<sub> [UTS] </sub>|<sub> Current Unix time stamp </sub>|  |
 |   |  |<sub> [action] </sub>|<sub> tiltupstart <sub>|<sub> Starts moving camera ‘up’ </sub>|
-|   |  |  | tiltdownstart | Starts moving camera ‘down’ |
-|   |  |  | panleftstart | Starts moving camera ‘left’ |
-|   |  |  | panrightstart | Starts moving camera ‘right’ |
-|   |  |  | panlefttiltup | Starts moving camera ‘left & up’ |
-|   |  |  | panrighttiltup | Starts moving camera ‘right & up’ |
-|   |  |  | panlefttiltdown | Starts moving camera ‘left & down’ |
-|   |  |  | panrighttiltdown | Starts moving camera ‘right & down’ |
-|   |  |  | ptstop | Stops all camera motion |
+|   |  |  |<sub> tiltdownstart |<sub> Starts moving camera ‘down’ </sub>|
+|   |  |  |<sub> panleftstart |<sub> Starts moving camera ‘left’ </sub>|
+|   |  |  |<sub> panrightstart |<sub> Starts moving camera ‘right’ </sub>|
+|   |  |  |<sub> panlefttiltup |<sub> Starts moving camera ‘left & up’</sub> |
+|   |  |  |<sub> panrighttiltup |<sub> Starts moving camera ‘right & up’</sub> |
+|   |  |  |<sub> panlefttiltdown |<sub> Starts moving camera ‘left & down’</sub> |
+|   |  |  |<sub> panrighttiltdown |<sub> Starts moving camera ‘right & down’ </sub>|
+|   |  |  |<sub> ptstop |<sub> Stops all camera motion</sub>|
 
 Notes:
 
