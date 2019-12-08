@@ -1,5 +1,5 @@
 ## Camera Motion
-[Pan and tilt](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#Pan-&-tilt), [zoom](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#zoom), get zoom position, home, and saving and recalling presets.
+[Pan and tilt](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#Pan-&-tilt), [zoom](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#zoom), [get zoom position](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-get-zoom-position), [home]((http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#home), and saving and recalling [presets]((http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#Presets).
 
 ## Camera settings
 Focus, white balance, mirror, and exposure.
