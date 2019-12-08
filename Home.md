@@ -5,4 +5,4 @@ Lumens IP Camera Control is an open source software project designed to control 
 IP camera control allows use of existing Ethernet networks in a building to control the cameras, and allows operators to get live, low-latency video of each camera on the operator's computer.  Each camera has a separate, dedicated Ethernet cable, instead of all cameras daisy-chained in serial (like Christmas lights).  This means that if one camera control wire is damaged or unplugged during a broadcast, control of only the one camera is lost instead of all cameras.
 
 ## Lumens HTTP Control
-This project uses [Lumens HTTP Control](Lumens HTTP Control) instead of the Lumens C++ SDK API, ONVIF, or Visca over IP.  
+This project uses [Lumens HTTP Control](Lumens-HTTP-Control) instead of the Lumens C++ SDK API, ONVIF, or Visca over IP.  
