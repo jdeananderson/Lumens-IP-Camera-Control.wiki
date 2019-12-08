@@ -162,6 +162,110 @@ Notes:
 *   Send the move commands about 10 times a second or so.
 *   There does not seem to be a way within the URL controls to change the pan or tilt speeds.
 ## Zoom
+Changes the zoom level of the camera lens
+
+
+<table>
+  <tr>
+   <td><strong>Function</strong>
+   </td>
+   <td><strong>Command</strong>
+   </td>
+   <td><strong>Variable</strong>
+   </td>
+   <td><strong>Values</strong>
+   </td>
+   <td><strong>Comments</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>Zoom
+   </td>
+   <td>http://[camera ip]/vb.htm?[action]=[zoomposition]&_=[UTS]
+   </td>
+   <td>[camera ip]
+   </td>
+   <td>Camera’s current ip
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>[UTS]
+   </td>
+   <td>Current Unix time stamp
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>[action]
+   </td>
+   <td>zoompositionfromindex
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>[zoomposition]
+   </td>
+   <td>1
+   </td>
+   <td>Lowest zoom position
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>...
+   </td>
+   <td>Ranges from 1 to 37
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>37
+   </td>
+   <td>Highest zoom position
+   </td>
+  </tr>
+</table>
+
+
+Notes:
+
+
+
+*   [zoomposition] returns “OK zoompositionfromindex “
+*   The 37 zoom levels correspond to the “levels” of zoom as seen below.  So for example, a zoomposition of “1” is a 1x  zoom, and a zoomposition of “8” is a “1.7x” zoom.
+
+[1,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2,2.2,2.4,2.6,2.8,3,3.3,3.6,4,4.5,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]
+
+
+
+*   There does not seem to be a way within the URL controls to change the zoom speed.
+
 ## Query current zoom level
 ## Home Position
 ## Presets
