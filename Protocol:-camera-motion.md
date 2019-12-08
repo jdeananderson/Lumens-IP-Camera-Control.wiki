@@ -8,7 +8,7 @@ Moves the camera up, down, left, and right
 | :--- | :--- | :--- | :--- | :--- |
 | <sub> Pan & Tilt </sub>|<sub> http://[camera ip]/vb.htm?[action]=1&_=[UTS] </sub>|<sub> [camera ip] </sub>|<sub> Camera’s current ip </sub>|  |
 |   |  |<sub> [UTS] </sub>|<sub> Current Unix time stamp </sub>|  |
-|   |  |<sub> [action] </sub>| tiltupstart <sub>|<sub> Starts moving camera ‘up’ </sub>|
+|   |  |<sub> [action] </sub>|<sub> tiltupstart <sub>|<sub> Starts moving camera ‘up’ </sub>|
 |   |  |  | tiltdownstart | Starts moving camera ‘down’ |
 |   |  |  | panleftstart | Starts moving camera ‘left’ |
 |   |  |  | panrightstart | Starts moving camera ‘right’ |
