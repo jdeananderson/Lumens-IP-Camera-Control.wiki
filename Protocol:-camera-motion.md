@@ -4,7 +4,7 @@ Camera motion is controlled by passing actions to vb.htm.  Each action should re
 
 Moves the camera up, down, left, and right
 
-|<sub> **Function** </sub> |<sub> **Command** </sub>|<sub> **Variable** </sub>|<sub> **Values** </sub>|<sub> **Comments** </sub>|
+| <sub> **Function** </sub> | <sub> **Command** </sub >| <sub> **Variable** </sub> | <sub> **Values** </sub> | <sub> **Comments** </sub> |
 | :--- | :--- | :--- | :--- | :--- |
 | <sub> Pan & Tilt </sub>|<sub> http://[camera ip]/vb.htm?[action]=1&_=[UTS] </sub>|<sub> [camera ip] </sub>|<sub> Camera’s current ip </sub>|  |
 |   |  |<sub> [UTS] </sub>|<sub> Current Unix time stamp </sub>|  |
@@ -72,12 +72,15 @@ Notes:
 *   Getzoompositon is mispelled in the Lumens vb.htm, and is missing an “i”.
 ## Home Position
 Returns camera to straight dead center
+
 | <sub> **Function** </sub>|<sub> **Command** </sub>|<sub> **Variable** </sub>|<sub> **Values** </sub>|<sub> **Comments** </sub>|
 | :--- | :--- | :--- | :--- | :--- |
 |<sub>  Home Position</sub> |<sub> http://[camera ip]/vb.htm?[action]=1&_=[UTS] </sub>|<sub> [camera ip] </sub>|<sub> Camera’s current ip </sub>|  |
 |   |  |<sub> [UTS] </sub>|<sub> Current Unix time stamp</sub> |  |
 |   |  | <sub>[action] </sub>|<sub> ptzgotohome </sub>|<sub> Moves camera to home position </sub>|
+
 Notes:
-*Do NOT follow ptzgotohome by a “pstop” command; it will stop the camera from moving all the way to the home position.
+
+* Do NOT follow ptzgotohome by a “pstop” command; it will stop the camera from moving all the way to the home position.
 
 ## Presets
