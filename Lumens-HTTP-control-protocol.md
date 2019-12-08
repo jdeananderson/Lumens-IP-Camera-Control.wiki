@@ -1,17 +1,10 @@
 ## Camera Motion
-### Pan and tilt
-### Zoom
-### Query current zoom level
-### Home Position
-### Presets
+Camera motion covers commands such as pan and tilt, zoom, home, and saving and recalling presets.
 
-## Camera Settings
-### Focus
-### White Balance
-### Mirror
-### Exposure
+## Camera settings
+Camera settings includes focus, white balance, mirror, and exposure.
 
-## Picture Settings
+## Picture settings
 ### Picture effect
 ### 2D Dynamic noise reduction
 ### 3D Dynamic noise reduction
