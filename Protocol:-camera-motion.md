@@ -84,6 +84,9 @@ Notes:
 * Do NOT follow ptzgotohome by a “pstop” command; it will stop the camera from moving all the way to the home position.
 
 ## Presets
+Sets and recalls presets saved in the camera itself.  Presets include PTZ location plus camera settings such as exposure, whitebalance, etc.
+
+
  | <sub> **Function** </sub>| <sub>**Command** </sub>| <sub>**Variable** </sub>| <sub>**Values** </sub>| <sub>**Comments** </sub>|
 | :--- | :--- | :--- | :--- | :--- |
 | <sub> Preset </sub>| <sub>http://[camera ip]/vb.htm?[action]=[position number]&_=[UTS]</sub> | <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
