@@ -161,7 +161,7 @@ Notes:
 *   All pan and tilt commands will start the camera in motion in the specified direction until told to "ptstop".  
 *   Send the move commands about 10 times a second or so.
 *   There does not seem to be a way within the URL controls to change the pan or tilt speeds.
-### Zoom
-### Query current zoom level
-### Home Position
-### Presets
+## Zoom
+## Query current zoom level
+## Home Position
+## Presets
