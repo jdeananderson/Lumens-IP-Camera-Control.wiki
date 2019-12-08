@@ -1,5 +1,5 @@
 ## Camera Motion
-Pan and tilt, [zoom](http://github.com/Lumens-Camera-Control/wiki/Protocol:-camera-motion#zoom), get zoom position, home, and saving and recalling presets.
+Pan and tilt, [zoom](http://github.com/jdeananderson/Lumens-Camera-Control/wiki/Protocol:-camera-motion#zoom), get zoom position, home, and saving and recalling presets.
 
 ## Camera settings
 Focus, white balance, mirror, and exposure.
