@@ -4,8 +4,9 @@ Camera motion is controlled by passing actions to vb.htm.  Each action should re
 
 Moves the camera up, down, left, and right
 
-|  Pan & Tilt | http://[camera ip]/vb.htm?[action]=1&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
+|  Pan & Tilt | http://[camera ip]/vb.htm?[action]=1&_=[UTS] | [camera ip] | Camera’s current ip |  |
 |   |  | [UTS] | Current Unix time stamp |  |
 |   |  | [action] | tiltupstart | Starts moving camera ‘up’ |
 |   |  |  | tiltdownstart | Starts moving camera ‘down’ |
