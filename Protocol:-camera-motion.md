@@ -1,7 +1,3 @@
-table {
-    width:100%;
-}
-
 Camera motion is controlled by passing actions to vb.htm.  Each action should receive a response of “OK” followed by the name of the action.  Multiple actions can be passed on one line, separated by an “&”.  For instance, it is possible to tell the camera on one line to go to a preset, and then start panning right.  
 
 ## Pan & tilt
@@ -165,6 +161,20 @@ Notes:
 *   All pan and tilt commands will start the camera in motion in the specified direction until told to "ptstop".  
 *   Send the move commands about 10 times a second or so.
 *   There does not seem to be a way within the URL controls to change the pan or tilt speeds.
+
+|  Pan & Tilt | http://[camera ip]/vb.htm?[action]=1&_=[UTS] | [camera ip] | Camera’s current ip |  |
+| :--- | :--- | :--- | :--- | :--- |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [action] | tiltupstart | Starts moving camera ‘up’ |
+|   |  |  | tiltdownstart | Starts moving camera ‘down’ |
+|   |  |  | panleftstart | Starts moving camera ‘left’ |
+|   |  |  | panrightstart | Starts moving camera ‘right’ |
+|   |  |  | panlefttiltup | Starts moving camera ‘left & up’ |
+|   |  |  | panrighttiltup | Starts moving camera ‘right & up’ |
+|   |  |  | panlefttiltdown | Starts moving camera ‘left & down’ |
+|   |  |  | panrighttiltdown | Starts moving camera ‘right & down’ |
+|   |  |  | ptstop | Stops all camera motion |
+
 ## Zoom
 Changes the zoom level of the camera lens
 
