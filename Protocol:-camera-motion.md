@@ -55,84 +55,13 @@ Notes:
 Returns current zoom level of the camera
 
 
-<table>
-  <tr>
-   <td><strong>Function</strong>
-   </td>
-   <td><strong>Command</strong>
-   </td>
-   <td><strong>Variable</strong>
-   </td>
-   <td><strong>Values</strong>
-   </td>
-   <td><strong>Comments</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>Query zoom position
-   </td>
-   <td>http://[camera ip]/vb.htm?getzoompositon&_=[UTS]
-   </td>
-   <td>[camera ip]
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>[UTS]
-   </td>
-   <td>Current Unix time stamp
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>Returns:  
-<p>
-OK getzoompositon=[zoom level] 
-<p>
-from the camera
-   </td>
-   <td>1
-   </td>
-   <td>Lowest “zoom level” queried
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>...
-   </td>
-   <td>[zoom level] returned from camera ranges from 1 to 37
-   </td>
-  </tr>
-  <tr>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>37
-   </td>
-   <td>Highest “zoom level” queried
-   </td>
-  </tr>
-</table>
+|<sub>  **Function**</sub> |<sub> **Command**</sub> |<sub> **Variable** </sub>|<sub> **Values** </sub>|<sub> **Comments**</sub> |
+| :--- | :--- | :--- | :--- | :--- |
+| <sub> Query zoom position </sub>|<sub> http://[camera ip]/vb.htm?getzoompositon&_=[UTS] </sub>|<sub> [camera ip]</sub> |  |  |
+|   |  |<sub> [UTS] </sub>|<sub> Current Unix time stamp </sub>|  |
+|   |  |<sub> Returns: <br/>OK getzoompositon=[zoom level] <br/>from the camera </sub>|<sub> 1</sub> |<sub> Lowest “zoom level” queried </sub>|
+|   |  |  | <sub>...</sub> | <sub>[zoom level] returned from camera ranges from 1 to 37 </sub>|
+|   |  |  |<sub> 37 </sub>|<sub> Highest “zoom level” queried</sub> |
 
 
 Notes:
