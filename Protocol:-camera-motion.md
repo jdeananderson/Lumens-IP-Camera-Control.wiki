@@ -29,14 +29,14 @@ Notes:
 Changes the zoom level of the camera lens
 
 
-|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+|<sub>  **Function** </sub>|<sub> **Command** </sub>|<sub> **Variable** </sub>|<sub> **Values**</sub> |<sub> **Comments** </sub>|
 | :--- | :--- | :--- | :--- | :--- |
-|  Zoom | http://[camera ip]/vb.htm?[action]=[zoomposition]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [action] | zoompositionfromindex |  |
-|   |  | [zoomposition] | 1 | Lowest zoom position |
-|   |  |  | ... | Ranges from 1 to 37 |
-|   |  |  | 37 | Highest zoom position |
+|<sub>  Zoom </sub>|<sub> http://[camera ip]/vb.htm?[action]=[zoomposition]&_=[UTS] </sub>|<sub> [camera ip]</sub> |<sub> Camera’s current ip </sub>|  |
+|   |  |<sub> [UTS] |<sub> Current Unix time stamp </sub>|  |
+|   |  |<sub> [action] |<sub> zoompositionfromindex</sub> |  |
+|   |  |<sub> [zoomposition]</sub> |<sub> 1 </sub>|<sub> Lowest zoom position </sub>|
+|   |  |  | <sub>... </sub>|<sub> Ranges from 1 to 37 </sub>|
+|   |  |  | <sub>37 </sub>|<sub> Highest zoom position</sub> |
 
 Notes:
 
