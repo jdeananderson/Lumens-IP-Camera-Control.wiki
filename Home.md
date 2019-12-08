@@ -14,12 +14,11 @@ Control of Lumens IP cameras through HTTP is made by sending GET requests with t
 
 1. Lumens cameras have their own completely different set of HTTP commands.
 The **web calls are different** from standard CGI control, but similar.  You just need to know the syntax, which this Wiki attempts to provide.
-2. Not all functions of the camera are available through HTTP control; 
-there is currently **no way to change the PTZ speed control**, but there are work-arounds for this.
+2. There is currently **no way to change the PTZ speed**, but there are work-arounds for this.
 3. **Lumens does not provide documentation** on use of their HTTP interface, but
 his Wiki attempts to provide that documentation.  The documentation here on the Lumens HTTP protocol is based on a Lumens VC-A50P running firmware VIL123.
 
-## What is meant by No HTTP PTZ speed control?
+## What is meant by there is no way to change the HTTP PTZ speed?
 
 The Lumens HTTP interface allows a user to pan, tilt, and zoom the camera, but it is not possible to change the speed of the pan, tilt, or zoom movements. The permanently set speeds used for HTTP control is slow, but reasonable for making fine adjustments during a broadcast, or creating presets.  The speed of recalling presets through HTTP control is set at maximum.  This means that once presets are established, a user can conveniently recall camera presets at maximum speed, and can then make fine PTZ adjustments at the slowest speed using the mouse, keyboard, or game controller.  This seems to be a reasonable workflow for live broadcast environments and is not a reason to be concerned about not having control of PTZ speeds. This also means that proportional speed control is not available when using a game controller like on many professional hardware controllers.  That means the controller reacts the same to pushing the joystick a little bit to the left verses all the way to the left...  in both of these cases, it will simply move the camera left at a slow speed.
 
