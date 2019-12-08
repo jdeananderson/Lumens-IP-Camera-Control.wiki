@@ -71,4 +71,10 @@ Notes:
 *   Many camera settings may have changed after loading a preset, and it is preferred to load  ini.htm call to retrieve all camera settings into the UI. Look for zoomposition=[zoom level] in the ini.htm file.
 *   Getzoompositon is mispelled in the Lumens vb.htm, and is missing an “i”.
 ## Home Position
+| <sub> **Function** <sub>|<sub> **Command** <sub>|<sub> **Variable** <sub>|<sub> **Values** <sub>|<sub> **Comments** <sub>|
+| :--- | :--- | :--- | :--- | :--- |
+|<sub>  Home Position<sub> |<sub> http://[camera ip]/vb.htm?[action]=1&_=[UTS] <sub>|<sub> [camera ip] <sub>|<sub> Camera’s current ip <sub>|  |
+|   |  |<sub> [UTS] <sub>|<sub> Current Unix time stamp<sub> |  |
+|   |  | <sub>[action] <sub>|<sub> ptzgotohome <sub>|<sub> Moves camera to home position <sub>|
+
 ## Presets
