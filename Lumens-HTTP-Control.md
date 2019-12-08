@@ -1,3 +1,6 @@
+## Lumens HTTP Control Protocol
+See the full documentation in the [Lumens HTTP Control protocol](Lumens-HTTP-Control-protocol) article.
+
 ## Lumens HTTP Control vs the Lumens C++ SDK API
 Lumens does provide a C++ SDK API that allows full control of all functions of their IP Lumens cameras.  There is some  documentation and examples provided.  This open source project does NOT use this Lumens C++ SDK API.  Instead, this project uses HTTP calls to each camera's on-board webserver; the same web calls that are used when logging into the internal camera website to change settings, or use "Live View", etc.
 
