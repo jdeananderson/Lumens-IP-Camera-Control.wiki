@@ -93,3 +93,7 @@ Notes:
 |   |  | <sub>[position number]</sub> | <sub>0 </sub>| <sub>Lowest preset number</sub> |
 |   |  |  | <sub>... </sub>| <sub>Presets 0 through 127</sub> |
 |   |  |  | <sub>127 </sub>| <sub>Highest preset number</sub>  | 
+
+Notes:
+* Do NOT follow load preset by a stop command; it will stop the camera from moving all the way to the preset location.
+* Loading a preset may change every camera parameter including but not limited to  zoom, whitebalance, exposure, etc.  This allows the various presets stored in the camera  to account for different venues, lighting conditions of various camera angles, and other factors.  This does however mean that all camera parameters may have changed after loading a camera preset, and whatever parameters that were previously tracked in the user interface as local variables may no longer be relevant.  It is recommended to reload all camera settings into the UI from a call to ini.htm after calling a camera preset.
