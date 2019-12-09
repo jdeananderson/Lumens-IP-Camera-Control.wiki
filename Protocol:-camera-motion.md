@@ -89,8 +89,8 @@ Returns camera to straight dead center
 
 * Do NOT follow ptzgotohome by a “pstop” command; it will stop the camera from moving all the way to the home position.
 #### Example:
-Move the camera at IP address 192.168.2.137 to the home position
-````
+Move the camera at IP address 192.168.2.137 to the home position.  Remember to NOT follow a ptzgotohome by a ptstop command.
+```
 http://192.168.2.137/vb.htm?ptzgotohome=1&_=1574814134541
 ```
 ## Presets
