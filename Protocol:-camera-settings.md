@@ -12,27 +12,27 @@ Controls focusing of the camera lens.
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
 | <sub> Manual Focus </sub>| <sub>http://[camera ip]/vb.htm?focusautoidx=0&afzoomtrackingidx=[ptz assist]&_=[UTS]</sub> |<sub> [camera ip] </sub>| <sub>Camera’s current ip</sub> |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [ptz assist] | 0 | PTZ assist disabled |
-|   |  |  | 1 | PTZ assist enabled |
-|  Manual Focus Position | http://[camera ip]/vb.htm?focuspositon=[position number]&_=[UTS] (see notes 2 and 3) | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [position number] | 0 | 0 is the furthest focus position |
-|   |  |  | ... | 0 through 963 |
-|   |  |  | 963 | 963 is the closest focus position |
-|  Auto Focus | http://[camera ip]/vb.htm?focusautoidx=1&afsensitivityidx=[af sensitivity]&afspeednameidx=[af speed] &afframenameidx=[af frame]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [af sensitivity] | 0 | Auto focus sensitivity “low” |
-|   |  |  | 1 | Auto focus sensitivity “Middle” |
-|   |  |  | 2 | Auto focus sensitivity “high” |
-|   |  | [af speed] | 0 | AF speed “Fast” |
-|   |  |  | 1 | AF speed “Normal” |
-|   |  | [af frame] | 0 | AF based on “Full Frame” |
-|   |  |  | 1 | AF uses only “Center” |
-|  Zoom Tracking | http://[camera ip]vb.htm?afzoomtrackingidx=[tracking state]&=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [tracking state] | 1 | Zoom tracking “on” |
-|   |  |  | 0 | Zoom tracking “off” |
+|   |  | <sub>[UTS] </sub>|<sub> Current Unix time stamp </sub>|  |
+|   |  |<sub> [ptz assist] </sub>|<sub> 0 </sub>|<sub> PTZ assist disabled </sub>|
+|   |  |  |<sub> 1 </sub>| <sub>PTZ assist enabled </sub>|
+|<sub>  Manual Focus Position</sub> | <sub>http://[camera ip]/vb.htm?focuspositon=[position number]&_=[UTS] (see notes 2 and 3) </sub>|<sub> [camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[position number] </sub>| <sub>0 </sub>|<sub> 0 is the furthest focus position </sub>|
+|   |  |  |<sub> ... </sub>| <sub>0 through 963 </sub>|
+|   |  |  | <sub>963 </sub>| <sub>963 is the closest focus position </sub>|
+|  <sub>Auto Focus </sub>| <sub>http://[camera ip]/vb.htm?focusautoidx=1&afsensitivityidx=[af sensitivity]&afspeednameidx=[af speed] &afframenameidx=[af frame]&_=[UTS] </sub>|<sub> [camera ip] </sub>|<sub> Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>|<sub> Current Unix time stamp </sub>|  |
+|   |  | <sub>[af sensitivity] </sub>|<sub> 0</sub> | <sub>Auto focus sensitivity “low” </sub>|
+|   |  |  | <sub>1 </sub>| <sub>Auto focus sensitivity “Middle” </sub>|
+|   |  |  | <sub>2 </sub>| <sub>Auto focus sensitivity “high” </sub>|
+|   |  | <sub>[af speed] </sub>|<sub> 0 </sub>|<sub> AF speed “Fast”</sub> |
+|   |  |  |<sub> 1 </sub>| <sub>AF speed “Normal” </sub>|
+|   |  | <sub>[af frame] </sub>|<sub> 0 </sub>| <sub>AF based on “Full Frame” </sub>|
+|   |  |  | <sub>1 </sub>| <sub>AF uses only “Center” </sub>|
+|  <sub>Zoom Tracking | <sub>http://[camera ip]vb.htm?afzoomtrackingidx=[tracking state]&=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip</sub> |  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp</sub> |  |
+|   |  | <sub>[tracking state]</sub> |<sub> 1 </sub>| <sub>Zoom tracking “on”</sub> |
+|   |  |  | <sub>0 </sub>| <sub>Zoom tracking “off” </sub>|
 ### White balance
 ### Mirror
 ### Exposure
