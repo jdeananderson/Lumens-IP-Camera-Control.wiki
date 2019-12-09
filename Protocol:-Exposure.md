@@ -17,3 +17,5 @@ Exposure is controlled by one of 5 modes as seen in the table below.  Each mode 
 
 #### Notes:
 * Ini.htm: exposuremodename=Full Auto;Shutter Pri;Iris Pri;Manual;White Board;Smooth Auto
+
+## Parameters used by each of the 5 exposure modes
