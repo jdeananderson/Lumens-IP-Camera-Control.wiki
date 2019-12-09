@@ -1,4 +1,4 @@
-## Lumens HTTP Protocol Documentation
+## Protocol Documentation
 Lumens does not appear to provide documentation for their HTTP protocol, but we have documented it in our
 [Lumens HTTP Protocol Wiki.](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-Index)
 
