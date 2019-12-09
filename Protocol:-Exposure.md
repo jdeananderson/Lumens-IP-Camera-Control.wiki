@@ -27,4 +27,4 @@ Exposure is controlled by one of 5 modes as seen in the table below.  Each mode 
 |  <sub>Iris Priority</sub> | <sub>Exposure compensation, Iris and Wide dynamic range</sub> | <sub>User sets iris opening and remaining parameters are chosen for optimal exposure User can customize image using exposure compensation and WDR. </sub>|
 | <sub> Manual</sub> | <sub>Gain, Iris, Wide dynamic range and Shutter Speed </sub>| <sub>User has complete manual control of exposure. </sub>|
 | <sub> White Board</sub>|<sub> None</sub> |<sub> Settings optimized for an instructor in front of a white board.</sub> |
-| <sub> Smooth Auto |<sub> None |<sub> Find description |
+| <sub> Smooth Auto |<sub> None |<sub> </sub> |
