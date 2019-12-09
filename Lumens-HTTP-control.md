@@ -1,8 +1,3 @@
-## Lumens HTTP control protocol
-Lumens does not provide documentation of their HTTP commands, however it is possible to monitor HTTP requests to the camera from a browser to understand each web call made by the internal camera website.  
-
-This Wiki attempts to document the syntax, use, and provide some examples of the [Lumens HTTP Control protocol](Lumens-HTTP-Control-protocol).  This documentation is based on the web interface from a Lumens VC-A50P camera running firmware VIL123.
-
 ## What is Lumens HTTP control, and where is the documentation?
 Control of Lumens IP cameras through HTTP is made by sending GET requests with the appropriate parameters to various htm files contained in the camera firmware.  This is similar to the relatively standard HTTP CGI commands available on several popular PTZ cameras today, with a few exceptions:
 
