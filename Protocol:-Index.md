@@ -18,10 +18,10 @@ This page serves as an index to find the various Lumens HTTP control commands.  
 [2D Dynamic noise reduction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#2D-Dynamic-noise-reduction)<br/>
 [3D Dynamic noise reduction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#3D-Dynamic-noise-reduction)<br/>
 [Image modes](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Image-modes)<br/>
-[Black level](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[Gamma correction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[Skin tone](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[Brightness](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[Contrast](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[Saturation](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[Sharpness](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Black level](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Black-level)<br/>
+[Gamma correction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Gamma-correction)<br/>
+[Skin tone](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Skin-tone)<br/>
+[Brightness](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Brightness)<br/>
+[Contrast](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Contrast)<br/>
+[Saturation](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Saturation)<br/>
+[Sharpness](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Sharpness)<br/>
