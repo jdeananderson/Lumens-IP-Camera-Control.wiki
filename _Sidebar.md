@@ -1,3 +1,3 @@
-Lumens HTTP Control
+Lumens IP Camera Control
 
-[What is Lumens HTTP protocol?](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Lumens-HTTP-control)
+[Lumens HTTP protocol](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Lumens-HTTP-protocol)
