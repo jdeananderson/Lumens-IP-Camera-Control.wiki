@@ -91,4 +91,14 @@ http://[camera ip]/vb.htm?paratest=reloadflag&_=[UTS]
 ```
 
 ### Mirror
+Used to mirror and or flip the camera output if mounted upside down on the ceiling
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Mirror | http://[camera ip/vb.htm?mirrornameidx=[number]&_=1575132845243 | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [number] | 0 | Off |
+|   |  |  | 1 | Mirror |
+|   |  |  | 2 | Flip |
+|   |  |  | 3 | Mirror + Flip |
 ### Exposure
