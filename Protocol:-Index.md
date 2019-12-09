@@ -9,7 +9,7 @@ This page serves as an index to find the various Lumens HTTP control commands
 
 #### Camera Settings
 [focus](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#Focus)</br>
-[white balance](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#White balance)</br>
+[white balance](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#White-balance)</br>
 [mirror](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#Mirror)</br>
 [exposure](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#Exposure)</br>
 
