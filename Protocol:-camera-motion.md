@@ -48,9 +48,7 @@ Changes the zoom level of the camera lens
 |   |  |  | <sub>... </sub>|<sub> Ranges from 1 to 37 </sub>|
 |   |  |  | <sub>37 </sub>|<sub> Highest zoom position</sub> |
 
-Notes:
-
-
+#### Notes:
 
 *   zoompositionfromindex returns “OK zoompositionfromindex “
 *   The 37 zoom levels correspond to the “levels” of zoom as seen below.  So for example, a zoomposition of “1” is a 1x  zoom, and a zoomposition of “8” is a “1.7x” zoom.
@@ -74,9 +72,7 @@ Returns current zoom level of the camera
 |   |  |  |<sub> 37 </sub>|<sub> Highest “zoom level” queried</sub> |
 
 
-Notes:
-
-
+#### Notes:
 
 *   Many camera settings may have changed after loading a preset, and it is preferred to load  ini.htm call to retrieve all camera settings into the UI. Look for zoomposition=[zoom level] in the ini.htm file.
 *   Getzoompositon is mispelled in the Lumens vb.htm, and is missing an “i”.
@@ -89,7 +85,7 @@ Returns camera to straight dead center
 |   |  |<sub> [UTS] </sub>|<sub> Current Unix time stamp</sub> |  |
 |   |  | <sub>[action] </sub>|<sub> ptzgotohome </sub>|<sub> Moves camera to home position </sub>|
 
-Notes:
+#### Notes:
 
 * Do NOT follow ptzgotohome by a “pstop” command; it will stop the camera from moving all the way to the home position.
 
@@ -107,6 +103,6 @@ Sets and recalls presets saved in the camera itself.  Presets include PTZ locati
 |   |  |  | <sub>... </sub>| <sub>Presets 0 through 127</sub> |
 |   |  |  | <sub>127 </sub>| <sub>Highest preset number</sub>  | 
 
-Notes:
+#### Notes:
 * Do NOT follow load preset by a stop command; it will stop the camera from moving all the way to the preset location.
 * Loading a preset may change every camera parameter including but not limited to  zoom, whitebalance, exposure, etc.  This allows the various presets stored in the camera  to account for different venues, lighting conditions of various camera angles, and other factors.  This does however mean that all camera parameters may have changed after loading a camera preset, and whatever parameters that were previously tracked in the user interface as local variables may no longer be relevant.  It is recommended to reload all camera settings into the UI from a call to [ini.htm](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:--htm-files#ini.htm) after calling a camera preset.
