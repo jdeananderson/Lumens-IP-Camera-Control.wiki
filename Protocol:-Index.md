@@ -8,10 +8,10 @@ This page serves as an index to find the various Lumens HTTP control commands
 [presets](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#Presets)<br/>
 
 #### Camera Settings
-[focus]
-[white balance]
-[mirror]
-[exposure]
+[focus](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#Focus)</br>
+[white balance](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#White balance)</br>
+[mirror](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#Mirror)</br>
+[exposure](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-settings#Exposure)</br>
 
 
 Picture effect, 2D Dynamic noise reduction, 3D Dynamic noise reduction, Image modes, Black level, Gamma correction, Skin tone, Brightness, Contrast, Saturation, Sharpness
