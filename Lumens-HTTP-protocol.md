@@ -1,4 +1,4 @@
-## What is Lumens HTTP protocol, and where is the documentation?
+## What is the Lumens HTTP protocol, and where is the documentation?
 Control of Lumens IP cameras through HTTP is made by sending GET requests with the appropriate parameters to various htm files contained in the camera firmware.  This is similar to the relatively standard HTTP CGI commands available on several popular PTZ cameras today, with a few exceptions:
 
 * Lumens cameras have their own completely different set of HTTP commands.
