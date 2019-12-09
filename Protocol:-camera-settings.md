@@ -70,18 +70,18 @@ Sets white balance, or color temperature of the image.
 |   |  |  |<sub> 10 </sub>|<sub> 6500K</sub> |
 |   |  |  |<sub> 11 </sub>|<sub> 8000K</sub> |
 |   |  |  |<sub> 12 </sub>|<sub> Wide Auto</sub> |
-|  One push<br/>(Only used in One Push WB mode) | http://[camera ip]/vb.htm?wbonepushtrigger=1&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  |  | “1” | Use as a “push button” in the UI. Place a piece of white paper in front of the camera, and send this command to tell the camera what the color white should look like. |
-|  Manual blue gain<br/>(only used in manual [5] white balance mode) | http://[camera ip]/vb.htm?cbgain=[gain]&_=[UTS} | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [gain] | 0 | Lowest cbgain value |
-|   |  |  | ... | Cbgain values range between 0 and 128 |
-|   |  |  | 128 | Highest cbgain value |
-|  Manual red gain<br/>(only used in manual [5] white balance mode) | http://[camera ip]/vb.htm?crgain=[gain]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [gain] | 0 | Lowest crgain value |
-|   |  |  | ... | Crgain values range between 0 and 128 |
-|   |  |  | 128 | Highest crgain value |
+|<sub>  One push<br/>(Only used in One Push WB mode) </sub>| <sub>http://[camera ip]/vb.htm?wbonepushtrigger=1&_=[UTS]</sub> | <sub>[camera ip] </sub>| <sub>Camera’s current ip</sub> |  |
+|   |  |<sub> [UTS] |<sub> Current Unix time stamp</sub> |  |
+|   |  |  | <sub>“1” |<sub> Use as a “push button” in the UI. Place a piece of white paper in front of the camera, and send this command to tell the camera what the color white should look like. </sub>|
+| <sub> Manual blue gain<br/>(only used in manual [5] white balance mode)</sub> |<sub> http://[camera ip]/vb.htm?cbgain=[gain]&_=[UTS}</sub> | <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp</sub> |  |
+|   |  | <sub>[gain] </sub>|<sub> 0 </sub>| <sub>Lowest cbgain value</sub> |
+|   |  |  | <sub>...</sub> | <sub>Cbgain values range between 0 and 128 </sub>|
+|   |  |  |<sub> 128 </sub>| <sub>Highest cbgain value </sub>|
+| <sub> Manual red gain<br/>(only used in manual [5] white balance mode) </sub>| <sub>http://[camera ip]/vb.htm?crgain=[gain]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  |<sub> [UTS] | <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[gain]</sub> | <sub>0</sub> | <sub>Lowest crgain value</sub> |
+|   |  |  | <sub>... </sub>| <sub>Crgain values range between 0 and 128</sub> |
+|   |  |  | <sub>128 </sub>| <sub>Highest crgain value</sub> |
 ### Mirror
 ### Exposure
