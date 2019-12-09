@@ -1,4 +1,5 @@
 [Lumens IP Camera Control](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki)
+***
 
 [Installation Instructions](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Installation-instructions)
 
