@@ -93,6 +93,7 @@ Move the camera at IP address 192.168.2.137 to the home position.  Remember to N
 ```
 http://192.168.2.137/vb.htm?ptzgotohome=1&_=1574814134541
 ```
+
 ## Presets
 Sets and recalls presets saved in the camera itself.  Presets include PTZ location plus camera settings such as exposure, whitebalance, etc.
 
