@@ -3,7 +3,7 @@ This page serves as an index to find the various Lumens HTTP control commands
 
 [pan and tilt](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#Pan-&-tilt)<br/>
 [zoom](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#zoom)<br/>
-[get zoom position](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-get-zoom-position)<br/>
+[get zoom position](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#Get-zoom-position)<br/>
 [home](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#home) <br/>
 [presets](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#Presets)<br/>
 
