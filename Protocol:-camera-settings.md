@@ -95,10 +95,15 @@ Used to mirror and or flip the camera output if mounted upside down on the ceili
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Mirror | http://[camera ip/vb.htm?mirrornameidx=[number]&_=1575132845243 | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [number] | 0 | Off |
-|   |  |  | 1 | Mirror |
-|   |  |  | 2 | Flip |
-|   |  |  | 3 | Mirror + Flip |
+| <sub> Mirror</sub> | <sub>http://[camera ip/vb.htm?mirrornameidx=[number]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip</sub> |  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp</sub> |  |
+|   |  | <sub>[number]</sub> |<sub> 0 </sub>| <sub>Off</sub> |
+|   |  |  | <sub>1 </sub>| <sub>Mirror</sub> |
+|   |  |  | <sub>2 </sub>| <sub>Flip </sub>|
+|   |  |  | <sub>3 </sub>| <sub>Mirror + Flip </sub>|
+
+#### Notes:
+* Option names from Ini.htm:  mirrorname=Off;Mirror;Flip;Mirror + Flip
+
+
 ### Exposure
