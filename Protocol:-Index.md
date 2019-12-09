@@ -15,9 +15,9 @@ This page serves as an index to find the various Lumens HTTP control commands.  
 
 #### Picture Settings
 [Picture effect](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[2D Dynamic noise reduction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[3D Dynamic noise reduction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
-[Image modes](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[2D Dynamic noise reduction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#2D-Dynamic-noise-reduction)<br/>
+[3D Dynamic noise reduction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#3D-Dynamic-noise-reduction)<br/>
+[Image modes](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Image-modes)<br/>
 [Black level](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
 [Gamma correction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
 [Skin tone](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
