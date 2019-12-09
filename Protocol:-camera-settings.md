@@ -39,7 +39,17 @@ Controls focusing of the camera lens.
 * Focuspositon IS misspelled in the Lumens command set, and is missing an “i”
 * To set manual focus to a particular position, it is necessary to put the camera in manual focus mode with ptz assist disabled prior to sending the focuspositon command.  
 * Not all focus position numbers are available at all zoom levels.  The camera can get very confused if focus is set to a number and the zoom level is changed to a number where the focus level is not valid.  Even if presets are called, and zoom levels are changed, the camera may not recover.  You must reboot the camera for it to recover.  It is recommended to use autofocus, turn off autofocus to “lock” the zoom, and then change the zoom number in small increments to lock camera  focus into position. 
-* All parameter updates are followed shortly thereafter by a paratest=reloadflag command:  http://[camera ip]/vb.htm?paratest=reloadflag&_=[UTS]
+* All parameter updates are followed shortly thereafter by a paratest=reloadflag command: 
+```
+http://[camera ip]/vb.htm?paratest=reloadflag&_=[UTS]
+```
+* Focus menu option names from ini.htm<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;focusautoname=Manual;Auto<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;afsensitivityname=Low;Middle;High<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;afspeedname=Fast;Normal<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;afframename=Full Frame;Center<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;afzoomtrackingname=On;Off<br/>
+
 
 ### White balance
 ### Mirror
