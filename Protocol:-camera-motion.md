@@ -41,7 +41,7 @@ Notes:
 
 
 
-*   [zoomposition] returns “OK zoompositionfromindex “
+*   zoompositionfromindex returns “OK zoompositionfromindex “
 *   The 37 zoom levels correspond to the “levels” of zoom as seen below.  So for example, a zoomposition of “1” is a 1x  zoom, and a zoomposition of “8” is a “1.7x” zoom.
 
 [1,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2,2.2,2.4,2.6,2.8,3,3.3,3.6,4,4.5,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]
