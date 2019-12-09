@@ -20,7 +20,7 @@ Exposure is controlled by one of 5 modes as seen in the table below.  Each mode 
 
 ### Parameters used by each of the 5 exposure modes
 
-|  **Exposure Mode** | **Parameters used** | **Mode Description** |
+|  **Exposure mode** | **Parameters used** | **Mode Description** |
 | :--- | :--- | :--- |
 |  <sub>Full Auto</sub> | <sub>Exposure compensation and Wide dynamic range</sub> | <sub>Automatic exposure, but user can customize image using exposure compensation and WDR. </sub>|
 |  <sub>Shutter Priority </sub>| <sub>Exposure compensation, Wide dynamic range and Shutter speed</sub> | <sub>User sets a shutter speed and remaining parameters are chosen for optimal exposure. User can customize image using exposure compensation and WDR. </sub>|
