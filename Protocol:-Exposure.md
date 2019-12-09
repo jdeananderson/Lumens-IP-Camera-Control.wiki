@@ -1,7 +1,7 @@
 ## Exposure
 Camera exposure controls how light reaches the camera sensor.  There are 5 exposure modes, that use various parameters.
 
-### Exposure Mode
+### Exposure modes
 Exposure is controlled by one of 5 modes as seen in the table below.  Each mode is controlled by parameters as seen in two tables below.
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
