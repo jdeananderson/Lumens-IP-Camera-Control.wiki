@@ -25,13 +25,16 @@ Notes:
 *   Send the move commands about 10 times a second or so.
 *   There does not seem to be a way within the URL controls to change the pan or tilt speeds.
 
-Example useage:
-The following example would cause the camera at 192.168.2.137 to pan right until the stop command is given.
-http://192.168.2.137/vb.htm?panrightstart=1&_=1574816874839
-http://192.168.2.137/vb.htm?panrightstart=1&_=1574816874846
-http://192.168.2.137/vb.htm?panrightstart=1&_=1574816874854
-http://192.168.2.137/vb.htm?panrightstart=1&_=1574816874862
-http://192.168.2.137/vb.htm?ptstop=1&_=1574816874870
+Example:   
+The following example would cause the camera at 192.168.2.137 to pan right until the stop command is given.  Remember that it is normal to send the PTZ "start" motion commands continually 10 times a second or so until the stop command is issued. This is not the case for the home or preset commands, just when specifying to start moving in a direction.
+
+```
+http://192.168.2.137/vb.htm?panrightstart=1&_=1574816874839<br/>
+http://192.168.2.137/vb.htm?panrightstart=1&_=1574816874846<br/>
+http://192.168.2.137/vb.htm?panrightstart=1&_=1574816874854<br/>
+http://192.168.2.137/vb.htm?panrightstart=1&_=1574816874862<br/>
+http://192.168.2.137/vb.htm?ptstop=1&_=1574816874870<br/>
+```
 
 ## Zoom
 Changes the zoom level of the camera lens
