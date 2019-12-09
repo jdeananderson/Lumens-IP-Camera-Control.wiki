@@ -17,5 +17,5 @@ This page serves as an index to find the various Lumens HTTP control commands
 Picture effect, 2D Dynamic noise reduction, 3D Dynamic noise reduction, Image modes, Black level, Gamma correction, Skin tone, Brightness, Contrast, Saturation, Sharpness
 
 #### htm files
-[vb.htm](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:--htm-files#vb.htm)
-[ini.htm](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:--htm-files#ini.htm)
+[vb.htm](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:--htm-files#vb.htm)<br/>
+[ini.htm](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:--htm-files#ini.htm)<br/>
