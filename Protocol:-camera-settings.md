@@ -83,5 +83,12 @@ Sets white balance, or color temperature of the image.
 |   |  | <sub>[gain]</sub> | <sub>0</sub> | <sub>Lowest crgain value</sub> |
 |   |  |  | <sub>... </sub>| <sub>Crgain values range between 0 and 128</sub> |
 |   |  |  | <sub>128 </sub>| <sub>Highest crgain value</sub> |
+
+#### Notes:
+* All parameter updates are followed shortly thereafter by a paratest=reloadflag command:  
+```
+http://[camera ip]/vb.htm?paratest=reloadflag&_=[UTS]
+```
+
 ### Mirror
 ### Exposure
