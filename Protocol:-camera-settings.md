@@ -1,4 +1,3 @@
-## Camera settings
 Camera settings are changed by passing parameters and values to vb.htm.  Each parameter update should receive an “OK” response, followed by the parameter name.  Multiple parameters can be altered on one command line by an “&” separator.  If multiple parameters are submitted, multiple responses are returned each with their own “OK” status (or other status) followed by the parameter name.  
 
 All parameter updates are followed shortly thereafter by a paratest=reloadflag command:  
@@ -59,18 +58,18 @@ Sets white balance, or color temperature of the image.
 | <sub> White balance mode </sub>|<sub> http://[camera ip]/vb.htm?wbmodeidx=[mode]&_=[UTS] </sub>|<sub> [camera ip] | <sub>Camera’s current ip </sub>|  |
 |   |  |<sub> [UTS]</sub> |<sub> Current Unix time stamp</sub> |  |
 |   |  |<sub> [mode] </sub>|<sub> 0 </sub>|<sub> Auto</sub> |
-|   |  |  | 1 | Indoor (3200K) |
-|   |  |  | 2 | Outdoor |
-|   |  |  | 3 | One Push WB (see “One Push”command below) |
-|   |  |  | 4 | ATW |
-|   |  |  | 5 | Manual (see cbgain and crgain commands below) |
-|   |  |  | 6 | Sodium Lamp |
-|   |  |  | 7 | 3000K |
-|   |  |  | 8 | 4300K |
-|   |  |  | 9 | 5000K |
-|   |  |  | 10 | 6500K |
-|   |  |  | 11 | 8000K |
-|   |  |  | 12 | Wide Auto |
+|   |  |  |<sub> 1</sub> | <sub>Indoor (3200K)</sub> |
+|   |  |  |<sub> 2</sub> |<sub> Outdoor </sub>|
+|   |  |  |<sub> 3</sub> | <sub>One Push WB (see “One Push”command below)</sub> |
+|   |  |  |<sub> 4 </sub>| <sub>ATW</sub> |
+|   |  |  |<sub> 5 </sub>|<sub> Manual (see cbgain and crgain commands below)</sub> |
+|   |  |  |<sub> 6 </sub>|<sub> Sodium Lamp </sub>|
+|   |  |  |<sub> 7</sub> |<sub> 3000K</sub> |
+|   |  |  |<sub> 8 </sub>|<sub> 4300K </sub>|
+|   |  |  |<sub> 9 </sub>| <sub>5000K </sub>|
+|   |  |  |<sub> 10 </sub>|<sub> 6500K</sub> |
+|   |  |  |<sub> 11 </sub>|<sub> 8000K</sub> |
+|   |  |  |<sub> 12 </sub>|<sub> Wide Auto</sub> |
 |  One push<br/>(Only used in One Push WB mode) | http://[camera ip]/vb.htm?wbonepushtrigger=1&_=[UTS] | [camera ip] | Camera’s current ip |  |
 |   |  | [UTS] | Current Unix time stamp |  |
 |   |  |  | “1” | Use as a “push button” in the UI. Place a piece of white paper in front of the camera, and send this command to tell the camera what the color white should look like. |
