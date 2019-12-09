@@ -52,5 +52,37 @@ http://[camera ip]/vb.htm?paratest=reloadflag&_=[UTS]
 
 
 ### White balance
+Sets white balance, or color temperature of the image.
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+| <sub> White balance mode </sub>|<sub> http://[camera ip]/vb.htm?wbmodeidx=[mode]&_=[UTS] </sub>|<sub> [camera ip] | <sub>Camera’s current ip </sub>|  |
+|   |  |<sub> [UTS]</sub> |<sub> Current Unix time stamp</sub> |  |
+|   |  |<sub> [mode] </sub>|<sub> 0 </sub>|<sub> Auto</sub> |
+|   |  |  | 1 | Indoor (3200K) |
+|   |  |  | 2 | Outdoor |
+|   |  |  | 3 | One Push WB (see “One Push”command below) |
+|   |  |  | 4 | ATW |
+|   |  |  | 5 | Manual (see cbgain and crgain commands below) |
+|   |  |  | 6 | Sodium Lamp |
+|   |  |  | 7 | 3000K |
+|   |  |  | 8 | 4300K |
+|   |  |  | 9 | 5000K |
+|   |  |  | 10 | 6500K |
+|   |  |  | 11 | 8000K |
+|   |  |  | 12 | Wide Auto |
+|  One push<br/>(Only used in One Push WB mode) | http://[camera ip]/vb.htm?wbonepushtrigger=1&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  |  | “1” | Use as a “push button” in the UI. Place a piece of white paper in front of the camera, and send this command to tell the camera what the color white should look like. |
+|  Manual blue gain<br/>(only used in manual [5] white balance mode) | http://[camera ip]/vb.htm?cbgain=[gain]&_=[UTS} | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [gain] | 0 | Lowest cbgain value |
+|   |  |  | ... | Cbgain values range between 0 and 128 |
+|   |  |  | 128 | Highest cbgain value |
+|  Manual red gain<br/>(only used in manual [5] white balance mode) | http://[camera ip]/vb.htm?crgain=[gain]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [gain] | 0 | Lowest crgain value |
+|   |  |  | ... | Crgain values range between 0 and 128 |
+|   |  |  | 128 | Highest crgain value |
 ### Mirror
 ### Exposure
