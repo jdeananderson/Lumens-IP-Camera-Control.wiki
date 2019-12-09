@@ -14,4 +14,14 @@ This page serves as an index to find the various Lumens HTTP control commands.  
 [exposure](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-Exposure)<br/>
 
 #### Picture Settings
-Picture effect, 2D Dynamic noise reduction, 3D Dynamic noise reduction, Image modes, Black level, Gamma correction, Skin tone, Brightness, Contrast, Saturation, Sharpness
+[Picture effect](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[2D Dynamic noise reduction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[3D Dynamic noise reduction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Image modes](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Black level](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Gamma correction](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Skin tone](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Brightness](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Contrast](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Saturation](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
+[Sharpness](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#picture-effect)<br/>
