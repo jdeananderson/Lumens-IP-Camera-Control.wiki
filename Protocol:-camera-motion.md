@@ -59,7 +59,7 @@ Changes the zoom level of the camera lens
 
 *   There does not seem to be a way within the URL controls to change the zoom speed.
 
-## Query current zoom level
+## Get zoom position
 Returns current zoom level of the camera
 
 
