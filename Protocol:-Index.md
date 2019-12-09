@@ -1,4 +1,4 @@
-This page serves as an index to find the various Lumens HTTP control commands
+This page serves as an index to find the various Lumens HTTP control commands.   The documentation here is based on observing a Lumens VC-A50P camera running firmware VIL123.
 
 #### Camera Motion
 [pan and tilt](http://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-camera-motion#Pan-&-tilt)<br/>
