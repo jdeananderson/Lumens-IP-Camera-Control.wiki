@@ -18,14 +18,14 @@ Moves the camera up, down, left, and right
 |   |  |  |<sub> panrighttiltdown |<sub> Starts moving camera ‘right & down’ </sub>|
 |   |  |  |<sub> ptstop |<sub> Stops all camera motion</sub>|
 
-Notes:
+### Notes:
 
 *   Returns:  “OK panrightstart” 
 *   All pan and tilt commands will start the camera in motion in the specified direction until told to "ptstop".  
 *   Send the move commands about 10 times a second or so.
 *   There does not seem to be a way within the URL controls to change the pan or tilt speeds.
 
-Example:   
+### Example:
 The following example would cause the camera at 192.168.2.137 to pan right until the stop command is given.  Remember that it is normal to send the PTZ "start" motion commands continually 10 times a second or so until the stop command is issued. This is not the case for the home or preset commands, just when specifying to start moving in a direction.
 
 ```
