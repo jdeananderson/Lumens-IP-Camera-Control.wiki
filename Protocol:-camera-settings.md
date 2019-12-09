@@ -4,6 +4,25 @@ Camera settings are changed by passing parameters and values to vb.htm.  Each pa
 All parameter updates are followed shortly thereafter by a paratest=reloadflag command:  http://[camera ip]/vb.htm?paratest=reloadflag&_=[UTS]
 
 ### Focus
+Controls focusing of the camera lens.
+ |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [position number] | 0 | 0 is the furthest focus position |
+|   |  |  | ... | 0 through 963 |
+|   |  |  | 963 | 963 is the closest focus position |
+|  Auto Focus | http://[camera ip]/vb.htm?focusautoidx=1&afsensitivityidx=[af sensitivity]&afspeednameidx=[af speed] &afframenameidx=[af frame]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [af sensitivity] | 0 | Auto focus sensitivity “low” |
+|   |  |  | 1 | Auto focus sensitivity “Middle” |
+|   |  |  | 2 | Auto focus sensitivity “high” |
+|   |  | [af speed] | 0 | AF speed “Fast” |
+|   |  |  | 1 | AF speed “Normal” |
+|   |  | [af frame] | 0 | AF based on “Full Frame” |
+|   |  |  | 1 | AF uses only “Center” |
+|  Zoom Tracking | http://[camera ip]vb.htm?afzoomtrackingidx=[tracking state]&=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [tracking state] | 1 | Zoom tracking “on” |
+|   |  |  | 0 | Zoom tracking “off” |
 ### White balance
 ### Mirror
 ### Exposure
