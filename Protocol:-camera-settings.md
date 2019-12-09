@@ -5,7 +5,14 @@ All parameter updates are followed shortly thereafter by a paratest=reloadflag c
 
 ### Focus
 Controls focusing of the camera lens.
- |  |
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Manual Focus | http://[camera ip]/vb.htm?focusautoidx=0&afzoomtrackingidx=[ptz assist]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [ptz assist] | 0 | PTZ assist disabled |
+|   |  |  | 1 | PTZ assist enabled |
+|  Manual Focus Position | http://[camera ip]/vb.htm?focuspositon=[position number]&_=[UTS] (see notes 2 and 3) | [camera ip] | Camera’s current ip |  |
 |   |  | [UTS] | Current Unix time stamp |  |
 |   |  | [position number] | 0 | 0 is the furthest focus position |
 |   |  |  | ... | 0 through 963 |
