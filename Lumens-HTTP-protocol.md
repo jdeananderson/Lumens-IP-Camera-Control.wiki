@@ -1,11 +1,7 @@
-## What is the Lumens HTTP protocol, and where is the documentation?
-Control of Lumens IP cameras through HTTP is made by sending GET requests with the appropriate parameters to various htm files contained in the camera firmware.  This is similar to the relatively standard HTTP CGI commands available on several popular PTZ cameras today, with a few exceptions:
+## Is the Lumens HTTP protocol supported by Lumens?
+Yes and no.  Lumens controls their IP cameras over HTTP through their internal web interfaces on each camera, but they do not provide any public documentation on how this works.  Control of Lumens IP cameras through HTTP is made by sending GET requests with the appropriate parameters to various htm files contained in the camera firmware.  This is similar to the relatively standard HTTP CGI commands available on several popular PTZ cameras today except Lumens cameras have their own completely different set of HTTP commands, and Lumens does not provide documentation on how it works.
 
-* Lumens cameras have their own completely different set of HTTP commands.
-The **web calls are different** from standard CGI control, but similar.  You just need to know the syntax, which this Wiki attempts to provide.  See the [Protocol Wiki](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-Lumens-HTTP-control).
-*  There is currently **no way to change the PTZ speed**, but there are work-arounds for this.
-* **Lumens does not provide documentation** on use of their HTTP interface, but
-his Wiki attempts to provide that documentation.  The documentation here on the Lumens HTTP protocol is based on a Lumens VC-A50P running firmware VIL123.
+The web calls are different from standard CGI control, but our [Lumens HTTP Protocol Wiki](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-Lumens-HTTP-control) attempts to provide that documentation.  The documentation here on the Lumens HTTP protocol is based on a Lumens VC-A50P running firmware VIL123.
 
 
 ## What is meant by there is no way to change the HTTP PTZ speed?
