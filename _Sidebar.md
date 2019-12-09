@@ -2,7 +2,11 @@
 ***
 
 [Installation instructions](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Installation-instructions)<br/>
+
 [Keyboard shortucts](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Keyboard-shortucts)<br/>
+
+[Game controllers](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Game-controllers)<br/>
+
 [FAQ](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/FAQ)<br/>
 ***
 [Lumens HTTP protocol](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Lumens-HTTP-protocol)
