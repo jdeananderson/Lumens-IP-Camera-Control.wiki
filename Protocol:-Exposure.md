@@ -19,3 +19,12 @@ Exposure is controlled by one of 5 modes as seen in the table below.  Each mode 
 * Ini.htm: exposuremodename=Full Auto;Shutter Pri;Iris Pri;Manual;White Board;Smooth Auto
 
 ### Parameters used by each of the 5 exposure modes
+
+|  **Exposure Mode** | **Parameters used** | **Mode Description** |
+| :--- | :--- | :--- |
+|  <sub>Full Auto</sub> | <sub>Exposure compensation and Wide dynamic range</sub> | <sub>Automatic exposure, but user can customize image using exposure compensation and WDR. </sub>|
+|  <sub>Shutter Priority </sub>| <sub>Exposure compensation, Wide dynamic range and Shutter speed</sub> | <sub>User sets a shutter speed and remaining parameters are chosen for optimal exposure. User can customize image using exposure compensation and WDR. </sub>|
+|  <sub>Iris Priority</sub> | <sub>Exposure compensation, Iris and Wide dynamic range</sub> | <sub>User sets iris opening and remaining parameters are chosen for optimal exposure User can customize image using exposure compensation and WDR. </sub>|
+| <sub> Manual</sub> | <sub>Gain, Iris, Wide dynamic range and Shutter Speed </sub>| <sub>User has complete manual control of exposure. </sub>|
+| <sub> White Board</sub>|<sub> None</sub> |<sub> Settings optimized for an instructor in front of a white board.</sub> |
+| <sub> Smooth Auto |<sub> None |<sub> Find description |
