@@ -1,9 +1,9 @@
 [Lumens IP Camera Control](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki)
 ***
 
-[Installation instructions](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Installation-instructions)
-[Keyboard shortucts](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Keyboard-shortucts)
-[FAQ](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/FAQ)
+[Installation instructions](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Installation-instructions)<br/>
+[Keyboard shortucts](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Keyboard-shortucts)<br/>
+[FAQ](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/FAQ)<br/>
 ***
 [Lumens HTTP protocol](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Lumens-HTTP-protocol)
 
