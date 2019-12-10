@@ -1,12 +1,25 @@
 ## Picture settings
 ### Picture effect
+Force picture to black and white or invert colors.
 ### 2D Dynamic noise reduction
+Used to reduce digital artifacts or “snow” created by high digital gain in low light pictures.  Typically used to clean up the foreground in poorly lit security camera images, such as an area under a streetlight.  Using 2D NR the area under the streetlight would be clear, but the entire poorly lit background would be grainy with digital artifacts.  High 2D NR values do not handle moving objects well.
+
 ### 3D Dynamic noise reduction
+Similar to 2D NR, but designed to handle moving objects better.
 ### Image modes
+Image modes adjust the brightness, contrast, saturation, black level, gamma, and skin tone of the image.  There are 6 preset modes and a “custom” mode where the user can manually specify the brightness and contrast of the image   The user can alter the sharpness of the image in all modes.  
+
 ### Black level
+Black Level adjusts how black dark areas of an image appear. 
 ### Gamma correction
+A form of contrast adjustment.
 ### Skin tone
 ### Brightness
+Affects how bright or dark the image appears
 ### Contrast
+Contrast is the difference in luminance or color that makes an object (or its representation in an image or display) distinguishable. In visual perception of the real world, contrast is determined by the difference in the color and brightness of the object and other objects within the same field of view.  (Wikipedia)
+
 ### Saturation
+Adjusts how much color appears in the image. 
 ### Sharpness
+Affects the detail, clarity, and contrast of the image
