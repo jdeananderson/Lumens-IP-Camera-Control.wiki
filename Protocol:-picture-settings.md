@@ -1,6 +1,9 @@
 ## Picture settings
 ### Picture effect
 Force picture to black and white or invert colors.
+#### Notes:
+* Ini.htm:  pictureeffectname=Off;Neg;B&W
+
 ### 2D Dynamic noise reduction
 Used to reduce digital artifacts or “snow” created by high digital gain in low light pictures.  Typically used to clean up the foreground in poorly lit security camera images, such as an area under a streetlight.  Using 2D NR the area under the streetlight would be clear, but the entire poorly lit background would be grainy with digital artifacts.  High 2D NR values do not handle moving objects well.
 
