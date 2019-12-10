@@ -1,4 +1,6 @@
 ## Picture settings
+Picture settings are software based effects that can be applied to the picture.  Camera settings affect how the lens and sensor capture the image, picture settings use software to change the transmitted image from the camera.
+
 ### Picture effect
 Force picture to black and white or invert colors.
 #### Notes:
