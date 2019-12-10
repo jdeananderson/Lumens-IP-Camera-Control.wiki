@@ -108,41 +108,41 @@ Affects how bright or dark the image appears
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Brightness | http://[camera ip]/vb.htm?brightness=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [level] | 0 | 0 is the lowest and darkest value |
-|   |  |  | ... | Level ranges from 0 to 25 |
-|   |  |  | 25 | 25 is the highest and brightest value |
+| <sub> Brightness </sub>| <sub>http://[camera ip]/vb.htm?brightness=[level]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[level] </sub>|<sub> 0 </sub>| <sub>0 is the lowest and darkest value </sub>|
+|   |  |  | <sub>... </sub>| <sub>Level ranges from 0 to 25 </sub>|
+|   |  |  | <sub>25 </sub>| <sub>25 is the highest and brightest value</sub> |
 
 ### Contrast
 Contrast is the difference in luminance or color that makes an object (or its representation in an image or display) distinguishable. In visual perception of the real world, contrast is determined by the difference in the color and brightness of the object and other objects within the same field of view.  (Wikipedia)
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Contrast | http://[camera ip]/vb.htm?contrast=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [level] | 0 | 0 is the lowest value |
-|   |  |  | ... | Level ranges from 0 to 25 |
-|   |  |  | 25 | 25 is the highest value |
+| <sub> Contrast </sub>| <sub>http://[camera ip]/vb.htm?contrast=[level]&_=[UTS] </sub>| <sub>[camera ip]</sub> | <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[level] </sub>| <sub>0 </sub>| <sub>0 is the lowest value </sub>|
+|   |  |  | <sub>... </sub>| <sub>Level ranges from 0 to 25 </sub>|
+|   |  |  | <sub>25</sub>| <sub>25 is the highest value </sub>|
 
 ### Saturation
 Adjusts how much color appears in the image. 
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Saturation | http://[camera ip]/vb.htm?saturation=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [level] | 0 | 0 is the lowest value and will make the image appear black and white |
-|   |  |  | ... | Level ranges from 0 to 25 |
-|   |  |  | 5 | 25 is the highest value |
+|  <sub>Saturation</sub> | <sub>http://[camera ip]/vb.htm?saturation=[level]&_=[UTS]</sub> | <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp</sub> |  |
+|   |  | <sub>[level] </sub>| <sub>0</sub> | <sub>0 is the lowest value and will make the image appear black and white</sub> |
+|   |  |  | <sub>... </sub>| <sub>Level ranges from 0 to 25 </sub>|
+|   |  |  | <sub>5 </sub>| <sub>25 is the highest value </sub>|
 
 ### Sharpness
 Affects the detail, clarity, and contrast of the image
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Sharpness | http://[camera ip]/vb.htm?sharpness=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [level] | 0 | 0 is the lowest value |
-|   |  |  | ... | Level ranges from 0 to 15 |
-|   |  |  | 5 | 15 is the highest and “sharpest” value |
+| <sub> Sharpness </sub>| <sub>http://[camera ip]/vb.htm?sharpness=[level]&_=[UTS]</sub> | <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp</sub> |  |
+|   |  | <sub>[level] </sub>| <sub>0 </sub>| <sub>0 is the lowest value </sub>|
+|   |  |  | <sub>... </sub>| <sub>Level ranges from 0 to 15</sub> |
+|   |  |  | <sub>5 </sub>| <sub>15 is the highest and “sharpest” value </sub>|
