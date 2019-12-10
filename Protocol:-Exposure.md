@@ -50,3 +50,13 @@ Combines multiple frames of video to try and compensate for areas of overexposur
 |   |  |  <sub>[setting] </sub>| <sub> 0 </sub>| <sub> WDR off </sub>|
 |   |  |  | <sub> ... </sub>| <sub> Values range from 0 through 5 </sub>|
 |   |  |  | <sub> 5 </sub>| <sub> Maximum compensation for high contrast lighting conditions.</sub> |
+
+### Shutter Priority Speed 
+Manually set shutter speed, all other exposure settings are automatic.  User can also set exposure compensation and WDR
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+| <sub> Shutter Priority Speed</sub> | <sub>http://[camera ip]/vb.htm?shutterpriidx=[speed]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp</sub> |  |
+|   |  | <sub>[speed] </sub>| <sub>0</sub> | <sub>Fastest shutter speed of 1/10000 </sub>|
+|   |  |  | <sub>...</sub> | <sub>Shutter speeds range from 0 to 21. Numbers 0-21 map to speeds returned by shutterpriname in ini.htm. (See note below)</sub> |
+|   |  |  | <sub>21 </sub>| <sub>Slowest shutter speed of 1/1 </sub>|
