@@ -1,4 +1,3 @@
-## Audio Settings
 Any change in audio settings always invokes 4 web calls;  the first sets if the audio is enabled or disabled, the second adjusts or reaffirms all audio parameters, the fourth runs the reloadflag code, and finally a call to ini.htm is made to query the current settings that the camera now has stored.  See example below:
 ```
 http://192.168.2.136/vb.htm?audioenable=0&_=1575729620818
