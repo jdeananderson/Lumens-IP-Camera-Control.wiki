@@ -14,3 +14,11 @@ Turns the audio on the camera on and off
 |   |  | [UTS] | Current Unix time stamp |  |
 |   |  | [state] | 0 | Audio disabled |
 |   |  |  | 1 | Audio enabled |
+
+### Audio mode
+Sets the source of the audio
+
+
+
+#### Notes:
+* ini.htm: audiomodename=Line In;Mic In
