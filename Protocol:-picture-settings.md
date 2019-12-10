@@ -70,14 +70,14 @@ Black Level adjusts how black dark areas of an image appear.
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Black Level | http://[camera ip]/vb.htm?blacklevelnameindex=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [level] | 0 | Off (Brightest setting) |
-|   |  |  | 1 | Type1: |
-|   |  |  | 2 | Type2: |
-|   |  |  | 3 | Type3: |
-|   |  |  | 4 | Type4: |
-|   |  |  | 5 | Type5: (Darkest setting) |
+| <sub> Black Level </sub>| <sub>http://[camera ip]/vb.htm?blacklevelnameindex=[level]&_=[UTS]</sub> | <sub>[camera ip]</sub> | <sub>Camera’s current ip</sub> |  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[level] </sub>| <sub>0 </sub>| <sub>Off (Brightest setting)</sub> |
+|   |  |  |<sub> 1 </sub>| <sub>Type1: </sub>|
+|   |  |  | <sub>2 </sub>| <sub>Type2: </sub>|
+|   |  |  | <sub>3 </sub>| <sub>Type3: </sub>|
+|   |  |  | <sub>4 </sub>| <sub>Type4: </sub>|
+|   |  |  | <sub>5 </sub>| <sub>Type5: (Darkest setting) </sub>|
 
 #### Notes:
 * Ini.htm:  blacklevelname=Off;Type1;Type2;Type3;Type4;Type5
@@ -88,11 +88,11 @@ A form of contrast adjustment.
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Gamma Correction | http://[camera ip]/vb.htm?gammanameindex=[correction]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [correction] | 0 | 0 |
-|   |  |  | ... | Correction ranges from 0 to 3 |
-|   |  |  | 3 | 3 |
+| <sub> Gamma Correction </sub>| <sub>http://[camera ip]/vb.htm?gammanameindex=[correction]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip</sub> |  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp</sub> |  |
+|   |  | <sub>[correction]</sub> |<sub> 0 </sub>|<sub> 0 </sub>|
+|   |  |  | <sub>...</sub> | <sub>Correction ranges from 0 to 3 </sub>|
+|   |  |  | <sub>3</sub> |<sub> 3 </sub>|
 
 #### Notes:
 * Ini.htm:  gammaname=0;1;2;3
@@ -101,11 +101,11 @@ A form of contrast adjustment.
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Skin Tone | http://[camera ip]/vb.htm?skintonenameindex=[tone]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [tone] | 0 | 0 is the lowest value |
-|   |  |  | ... | Tone ranges from 0 to 5 |
-|   |  |  | 5 | 5 is the highest value |
+|  <sub>Skin Tone</sub> | <sub>http://[camera ip]/vb.htm?skintonenameindex=[tone]&_=[UTS]</sub> | <sub>[camera ip]</sub> | <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS]</sub> | <sub>Current Unix time stamp</sub> |  |
+|   |  | <sub>[tone]</sub> | <sub>0 | <sub>0 is the lowest value</sub> |
+|   |  |  | <sub>... </sub>| <sub>Tone ranges from 0 to 5</sub> |
+|   |  |  | <sub>5 </sub>| <sub>5 is the highest value</sub> |
 
 #### Notes:
 * Ini.htm:  skintonename=0;1;2;3;4;5
