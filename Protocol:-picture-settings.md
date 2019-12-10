@@ -11,7 +11,6 @@ Force picture to black and white or invert colors.
 |   |  |<sub> [effect] </sub>|<sub> 0</sub> |<sub> Off (no effect applied)</sub> |
 |   |  |  |<sub> 1 </sub>| <sub>Neg (colors reversed) </sub>|
 |   |  |  |<sub> 2 </sub>| <sub>B&W (black and white) </sub>|
-
 #### Notes:
 * Ini.htm:  pictureeffectname=Off;Neg;B&W
 
@@ -25,7 +24,6 @@ Used to reduce digital artifacts or “snow” created by high digital gain in l
 |   |  | <sub>[value] </sub>|<sub> 0 </sub>|<sub> Off (no effect applied) </sub>|
 |   |  |  |<sub> ... </sub>| <sub>Value ranges from 0 to 5</sub> |
 |   |  |  | <sub>5 </sub>| <sub>Maximum effect applied </sub>|
-
 #### Notes:
 * Ini.htm:  img2dnrname=Auto;Off;1;2;3;4;5
 
@@ -41,7 +39,6 @@ Similar to 2D NR, but designed to handle moving objects better.
 |   |  |  | <sub>2 </sub>| <sub>Typ </sub>|
 |   |  |  | <sub>3</sub> | <sub>Max </sub>|
 |   |  |  | <sub>4 </sub>| <sub>Auto </sub>|
-
 #### Notes:
 * Ini.htm:  img3dnrname=Off;Low;Typ;Max;Auto
 
@@ -59,7 +56,6 @@ Image modes adjust the brightness, contrast, saturation, black level, gamma, and
 |   |  |  | <sub>4 </sub>| <sub>Mode 5: Brightness 13, Contrast 19, Saturation 10, BL Type1, Gamma 2, ST 2 </sub>|
 |   |  |  |<sub> 5 </sub>| <sub>Mode 6: Brightness 13, Contrast 16, Saturation 7, BL 1, Gamma 0, ST 2 </sub>|
 |   |  |  | <sub>6 </sub>| <sub>Custom: User sets Brightness, Contrast, Saturation, Black Level, Gamma, Skin Tone, and Saturation </sub>|
-
 #### Notes:
 * Ini.htm:  imagemodename=Mode1;Mode2;Mode3;Mode4;Mode5;Mode6;Custom
 * Call ini.htm after changing modes to get values of brightness, contrast and saturation from the camera and display in the UI
@@ -78,7 +74,6 @@ Black Level adjusts how black dark areas of an image appear.
 |   |  |  | <sub>3 </sub>| <sub>Type3: </sub>|
 |   |  |  | <sub>4 </sub>| <sub>Type4: </sub>|
 |   |  |  | <sub>5 </sub>| <sub>Type5: (Darkest setting) </sub>|
-
 #### Notes:
 * Ini.htm:  blacklevelname=Off;Type1;Type2;Type3;Type4;Type5
 * Only available to be set by the user in Custom mode
@@ -93,7 +88,6 @@ A form of contrast adjustment.
 |   |  | <sub>[correction]</sub> |<sub> 0 </sub>|<sub> 0 </sub>|
 |   |  |  | <sub>...</sub> | <sub>Correction ranges from 0 to 3 </sub>|
 |   |  |  | <sub>3</sub> |<sub> 3 </sub>|
-
 #### Notes:
 * Ini.htm:  gammaname=0;1;2;3
 
@@ -106,7 +100,6 @@ A form of contrast adjustment.
 |   |  | <sub>[tone]</sub> | <sub>0 | <sub>0 is the lowest value</sub> |
 |   |  |  | <sub>... </sub>| <sub>Tone ranges from 0 to 5</sub> |
 |   |  |  | <sub>5 </sub>| <sub>5 is the highest value</sub> |
-
 #### Notes:
 * Ini.htm:  skintonename=0;1;2;3;4;5
 
