@@ -95,3 +95,7 @@ Manually set exposure.  Must set gain, iris, WDR, shutter speed, and ptz assist 
 |   |  |<sub> [manual_fstop] </sub>|<sub> 0</sub> | <sub>Smallest iris opening of F18 </sub>|
 |   |  |  | <sub>...</sub> | <sub>Iris numbers range from 0 to 14. Numbers match to iris values returned by irismanualname in ini.htm (See note below) </sub>|
 |   |  |  |<sub> 14 </sub>| <sub>Largest iris opening of F1.6</sub> |
+
+#### Notes:
+* Ini.htm:  gainmanualname=0 dB;2 dB;4 dB;6 dB;8 dB;10 dB;12 dB;14 dB;16 dB;18 dB;20 dB
+* Ini.htm:  irismanualname=F18;F16;F13;F11;F9;F7.8;F6.3;F5.4;F4.5;F3.8;F3.2;F2.7;F2.2;F2;F1.6
