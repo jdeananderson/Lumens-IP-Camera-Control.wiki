@@ -6,11 +6,11 @@ Force picture to black and white or invert colors.
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Picture Effect | http://[camera ip]/vb.htm?pictureeffectnameindex=[effect]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [effect] | 0 | Off (no effect applied) |
-|   |  |  | 1 | Neg (colors reversed) |
-|   |  |  | 2 | B&W (black and white) |
+| <sub> Picture Effect </sub> | <sub>http://[camera ip]/vb.htm?pictureeffectnameindex=[effect]&_=[UTS] </sub>|<sub> [camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  |<sub> [UTS] </sub>|<sub> Current Unix time stamp</sub> |  |
+|   |  |<sub> [effect] </sub>|<sub> 0</sub> |<sub> Off (no effect applied)</sub> |
+|   |  |  |<sub> 1 </sub>| <sub>Neg (colors reversed) </sub>|
+|   |  |  |<sub> 2 </sub>| <sub>B&W (black and white) </sub>|
 
 #### Notes:
 * Ini.htm:  pictureeffectname=Off;Neg;B&W
@@ -20,11 +20,11 @@ Used to reduce digital artifacts or “snow” created by high digital gain in l
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  2D NR | http://[camera ip]/vb.htm?img2dnrnameindex=[value]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [value] | 0 | Off (no effect applied) |
-|   |  |  | ... | Value ranges from 0 to 5 |
-|   |  |  | 5 | Maximum effect applied |
+|<sub>  2D NR </sub>| <sub>http://[camera ip]/vb.htm?img2dnrnameindex=[value]&_=[UTS] </sub>|<sub> [camera ip]</sub> | <sub>Camera’s current ip </sub>|  |
+|   |  |<sub> [UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[value] </sub>|<sub> 0 </sub>|<sub> Off (no effect applied) </sub>|
+|   |  |  |<sub> ... </sub>| <sub>Value ranges from 0 to 5</sub> |
+|   |  |  | <sub>5 </sub>| <sub>Maximum effect applied </sub>|
 
 #### Notes:
 * Ini.htm:  img2dnrname=Auto;Off;1;2;3;4;5
@@ -34,13 +34,13 @@ Similar to 2D NR, but designed to handle moving objects better.
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  3D NR | http://[camera ip]/vb.htm?img3dnrnameindex=[value]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [value] | 0 | Off (no effect applied) |
-|   |  |  | 1 | Low |
-|   |  |  | 2 | Typ |
-|   |  |  | 3 | Max |
-|   |  |  | 4 | Auto |
+| <sub> 3D NR </sub>|<sub>http://[camera ip]/vb.htm?img3dnrnameindex=[value]&_=[UTS]</sub> | <sub>[camera ip] </sub>| <sub>Camera’s current ip</sub> |  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[value] </sub>| <sub>0 </sub>| <sub>Off (no effect applied)</sub> |
+|   |  |  | <sub>1 </sub>| <sub>Low </sub>|
+|   |  |  | <sub>2 </sub>| <sub>Typ </sub>|
+|   |  |  | <sub>3</sub> | <sub>Max </sub>|
+|   |  |  | <sub>4 </sub>| <sub>Auto </sub>|
 
 #### Notes:
 * Ini.htm:  img3dnrname=Off;Low;Typ;Max;Auto
@@ -50,15 +50,15 @@ Image modes adjust the brightness, contrast, saturation, black level, gamma, and
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Image Mode | http://[camera ip]/vb.htm?imagemodenameindex=[mode]&_=[UTS] | [camera ip] | Camera’s current ip |  |
-|   |  | [UTS] | Current Unix time stamp |  |
-|   |  | [mode] | 0 | Mode 1: Brightness 13, Conrast 16, Saturation 9, BL Type2, Gamma 1, ST 1 |
-|   |  |  | 1 | Mode 2: Brightness 13, Contrast 13, Saturation 12, BL Off, Gamma 1, ST 1 |
-|   |  |  | 2 | Mode 3: Brightness 13, Contrast 11, Saturation 5, BL Off, Gamma 0, ST 1 |
-|   |  |  | 3 | Mode 4: Brightness 13, Contrast 13, Saturation 13, BL OFF, Gamma 1, ST 1 |
-|   |  |  | 4 | Mode 5: Brightness 13, Contrast 19, Saturation 10, BL Type1, Gamma 2, ST 2 |
-|   |  |  | 5 | Mode 6: Brightness 13, Contrast 16, Saturation 7, BL 1, Gamma 0, ST 2 |
-|   |  |  | 6 | Custom: User sets Brightness, Contrast, Saturation, Black Level, Gamma, Skin Tone, and Saturation |
+| <sub> Image Mode </sub>| <sub>http://[camera ip]/vb.htm?imagemodenameindex=[mode]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[mode] </sub>| <sub>0 </sub>| <sub>Mode 1: Brightness 13, Conrast 16, Saturation 9, BL Type2, Gamma 1, ST 1 </sub>|
+|   |  |  | <sub>1 </sub>| <sub>Mode 2: Brightness 13, Contrast 13, Saturation 12, BL Off, Gamma 1, ST 1 </sub>|
+|   |  |  | <sub>2 </sub>| <sub>Mode 3: Brightness 13, Contrast 11, Saturation 5, BL Off, Gamma 0, ST 1 </sub>|
+|   |  |  | <sub>3 </sub>| <sub>Mode 4: Brightness 13, Contrast 13, Saturation 13, BL OFF, Gamma 1, ST 1 </sub>|
+|   |  |  | <sub>4 </sub>| <sub>Mode 5: Brightness 13, Contrast 19, Saturation 10, BL Type1, Gamma 2, ST 2 </sub>|
+|   |  |  |<sub> 5 </sub>| <sub>Mode 6: Brightness 13, Contrast 16, Saturation 7, BL 1, Gamma 0, ST 2 </sub>|
+|   |  |  | <sub>6 </sub>| <sub>Custom: User sets Brightness, Contrast, Saturation, Black Level, Gamma, Skin Tone, and Saturation </sub>|
 
 #### Notes:
 * Ini.htm:  imagemodename=Mode1;Mode2;Mode3;Mode4;Mode5;Mode6;Custom
