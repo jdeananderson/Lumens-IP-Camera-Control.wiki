@@ -18,7 +18,12 @@ Turns the audio on the camera on and off
 ### Audio mode
 Sets the source of the audio
 
-
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Audio mode | http://[camera ip]/vb.htm?audiomode=[mode]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [mode] | 0 | Line in |
+|   |  |  | 1 | Mic in |
 
 #### Notes:
 * ini.htm: audiomodename=Line In;Mic In
