@@ -99,15 +99,57 @@ A form of contrast adjustment.
 
 ### Skin tone
 
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Skin Tone | http://[camera ip]/vb.htm?skintonenameindex=[tone]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [tone] | 0 | 0 is the lowest value |
+|   |  |  | ... | Tone ranges from 0 to 5 |
+|   |  |  | 5 | 5 is the highest value |
+
 #### Notes:
 * Ini.htm:  skintonename=0;1;2;3;4;5
 
 ### Brightness
 Affects how bright or dark the image appears
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Brightness | http://[camera ip]/vb.htm?brightness=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [level] | 0 | 0 is the lowest and darkest value |
+|   |  |  | ... | Level ranges from 0 to 25 |
+|   |  |  | 25 | 25 is the highest and brightest value |
+
 ### Contrast
 Contrast is the difference in luminance or color that makes an object (or its representation in an image or display) distinguishable. In visual perception of the real world, contrast is determined by the difference in the color and brightness of the object and other objects within the same field of view.  (Wikipedia)
 
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Contrast | http://[camera ip]/vb.htm?contrast=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [level] | 0 | 0 is the lowest value |
+|   |  |  | ... | Level ranges from 0 to 25 |
+|   |  |  | 25 | 25 is the highest value |
+
 ### Saturation
 Adjusts how much color appears in the image. 
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Saturation | http://[camera ip]/vb.htm?saturation=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [level] | 0 | 0 is the lowest value and will make the image appear black and white |
+|   |  |  | ... | Level ranges from 0 to 25 |
+|   |  |  | 5 | 25 is the highest value |
+
 ### Sharpness
 Affects the detail, clarity, and contrast of the image
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Sharpness | http://[camera ip]/vb.htm?sharpness=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [level] | 0 | 0 is the lowest value |
+|   |  |  | ... | Level ranges from 0 to 15 |
+|   |  |  | 5 | 15 is the highest and “sharpest” value |
