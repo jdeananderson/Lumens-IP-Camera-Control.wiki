@@ -3,11 +3,28 @@ Picture settings are software based effects that can be applied to the picture. 
 
 ### Picture effect
 Force picture to black and white or invert colors.
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Picture Effect | http://[camera ip]/vb.htm?pictureeffectnameindex=[effect]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [effect] | 0 | Off (no effect applied) |
+|   |  |  | 1 | Neg (colors reversed) |
+|   |  |  | 2 | B&W (black and white) |
+
 #### Notes:
 * Ini.htm:  pictureeffectname=Off;Neg;B&W
 
 ### 2D Dynamic noise reduction
 Used to reduce digital artifacts or “snow” created by high digital gain in low light pictures.  Typically used to clean up the foreground in poorly lit security camera images, such as an area under a streetlight.  Using 2D NR the area under the streetlight would be clear, but the entire poorly lit background would be grainy with digital artifacts.  High 2D NR values do not handle moving objects well.
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  2D NR | http://[camera ip]/vb.htm?img2dnrnameindex=[value]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [value] | 0 | Off (no effect applied) |
+|   |  |  | ... | Value ranges from 0 to 5 |
+|   |  |  | 5 | Maximum effect applied |
 
 #### Notes:
 * Ini.htm:  img2dnrname=Auto;Off;1;2;3;4;5
@@ -15,12 +32,33 @@ Used to reduce digital artifacts or “snow” created by high digital gain in l
 ### 3D Dynamic noise reduction
 Similar to 2D NR, but designed to handle moving objects better.
 
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  3D NR | http://[camera ip]/vb.htm?img3dnrnameindex=[value]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [value] | 0 | Off (no effect applied) |
+|   |  |  | 1 | Low |
+|   |  |  | 2 | Typ |
+|   |  |  | 3 | Max |
+|   |  |  | 4 | Auto |
 
 #### Notes:
 * Ini.htm:  img3dnrname=Off;Low;Typ;Max;Auto
 
 ### Image modes
 Image modes adjust the brightness, contrast, saturation, black level, gamma, and skin tone of the image.  There are 6 preset modes and a “custom” mode where the user can manually specify the brightness and contrast of the image   The user can alter the sharpness of the image in all modes.  
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Image Mode | http://[camera ip]/vb.htm?imagemodenameindex=[mode]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [mode] | 0 | Mode 1: Brightness 13, Conrast 16, Saturation 9, BL Type2, Gamma 1, ST 1 |
+|   |  |  | 1 | Mode 2: Brightness 13, Contrast 13, Saturation 12, BL Off, Gamma 1, ST 1 |
+|   |  |  | 2 | Mode 3: Brightness 13, Contrast 11, Saturation 5, BL Off, Gamma 0, ST 1 |
+|   |  |  | 3 | Mode 4: Brightness 13, Contrast 13, Saturation 13, BL OFF, Gamma 1, ST 1 |
+|   |  |  | 4 | Mode 5: Brightness 13, Contrast 19, Saturation 10, BL Type1, Gamma 2, ST 2 |
+|   |  |  | 5 | Mode 6: Brightness 13, Contrast 16, Saturation 7, BL 1, Gamma 0, ST 2 |
+|   |  |  | 6 | Custom: User sets Brightness, Contrast, Saturation, Black Level, Gamma, Skin Tone, and Saturation |
 
 #### Notes:
 * Ini.htm:  imagemodename=Mode1;Mode2;Mode3;Mode4;Mode5;Mode6;Custom
@@ -30,6 +68,17 @@ Image modes adjust the brightness, contrast, saturation, black level, gamma, and
 ### Black level
 Black Level adjusts how black dark areas of an image appear. 
 
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Black Level | http://[camera ip]/vb.htm?blacklevelnameindex=[level]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [level] | 0 | Off (Brightest setting) |
+|   |  |  | 1 | Type1: |
+|   |  |  | 2 | Type2: |
+|   |  |  | 3 | Type3: |
+|   |  |  | 4 | Type4: |
+|   |  |  | 5 | Type5: (Darkest setting) |
+
 #### Notes:
 * Ini.htm:  blacklevelname=Off;Type1;Type2;Type3;Type4;Type5
 * Only available to be set by the user in Custom mode
@@ -37,11 +86,18 @@ Black Level adjusts how black dark areas of an image appear.
 ### Gamma correction
 A form of contrast adjustment.
 
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+|  Gamma Correction | http://[camera ip]/vb.htm?gammanameindex=[correction]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|   |  | [UTS] | Current Unix time stamp |  |
+|   |  | [correction] | 0 | 0 |
+|   |  |  | ... | Correction ranges from 0 to 3 |
+|   |  |  | 3 | 3 |
+
 #### Notes:
 * Ini.htm:  gammaname=0;1;2;3
 
 ### Skin tone
-
 
 #### Notes:
 * Ini.htm:  skintonename=0;1;2;3;4;5
