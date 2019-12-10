@@ -53,6 +53,7 @@ Combines multiple frames of video to try and compensate for areas of overexposur
 
 ### Shutter Priority Speed 
 Manually set shutter speed, all other exposure settings are automatic.  User can also set exposure compensation and WDR
+
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
 | <sub> Shutter Priority Speed</sub> | <sub>http://[camera ip]/vb.htm?shutterpriidx=[speed]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
