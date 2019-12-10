@@ -8,7 +8,7 @@ http://192.168.2.136/ini.htm
 
 Audio Enable
 http://192.168.2.136/vb.htm?audioenable=0&_=1575729620818
-0 is of, 1 is on
+0 is off, 1 is on
 
 Volume 0-10
 Preview?:
