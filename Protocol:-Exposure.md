@@ -31,3 +31,11 @@ Exposure is controlled by one of 5 modes as seen in the table below.  Each mode 
 
 ### Exposure compensation
 Allows user control to brighten and darken an image while using one of the various automatic exposure control modes.
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+| <sub> Exposure Compensation</sub> | http://[camera ip]/vb.htm?exposurelevelname=[level]&_=[UTS]</sub> |<sub> [camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  |<sub> [UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  |<sub> [level] </sub>| <sub>-6</sub> |<sub> Lowest compensation level (darkest) </sub>|
+|   |  |  | <sub>..</sub> | <sub>Levels range from -6 to 5</sub> |
+|   |  |  | <sub>5</sub> | <sub>Highest compensation level (brightest) </sub>|
