@@ -27,9 +27,23 @@ Image modes adjust the brightness, contrast, saturation, black level, gamma, and
 
 ### Black level
 Black Level adjusts how black dark areas of an image appear. 
+
+#### Notes:
+* Ini.htm:  blacklevelname=Off;Type1;Type2;Type3;Type4;Type5
+* Only available to be set by the user in Custom mode
+
 ### Gamma correction
 A form of contrast adjustment.
+
+#### Notes:
+* Ini.htm:  gammaname=0;1;2;3
+
 ### Skin tone
+
+
+#### Notes:
+* Ini.htm:  skintonename=0;1;2;3;4;5
+
 ### Brightness
 Affects how bright or dark the image appears
 ### Contrast
