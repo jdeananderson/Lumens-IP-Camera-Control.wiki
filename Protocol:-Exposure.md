@@ -76,4 +76,22 @@ Manually set Iris, all other exposure settings are automatic.  User can also set
 |   |  |  | <sub>14 </sub>| <sub>Largest iris opening of F1.6 </sub>
 #### Notes:
 * Ini.htm: irispriname=F18;F16;F13;F11;F9;F7.8;F6.3;F5.4;F4.5;F3.8;F3.2;F2.7;F2.2;F2;F1.6
-|
+
+### Manual Exposure
+Manually set exposure.  Must set gain, iris, WDR, shutter speed, and ptz assist mode of the camera.
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+| <sub> Gain </sub>| <sub>http://[camera ip]/vb.htm?exposuremodeindex=3&wdridx=[setting]&gainmanualidx=[gain]&<br/>shuttermanualidx=[manual_speed]&irismanualidx=[manual_fstop]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  |<sub> [UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  |<sub> exposuremodeindex=3 </sub>|  | <sub>As seen in table above, exposuremode=3 is “Manual Mode”</sub> |
+|   |  | <sub>wdrix=[setting] </sub>|  | <sub>See WDR table above</sub> |
+|   |  | <sub>[gain] </sub>|<sub> 0 </sub>|<sub> Lowest gain of 0dB </sub>|
+|   |  |  | <sub>... </sub>| <sub>Gain settings range fro 0dB to 20dB. Names for the 10 gain values are set by gainmanualname as returned by ini.htm. See note. More gain typically means more noise in the picture. </sub>|
+|   |  |  | <sub>10 </sub>| <sub>Highest gain of 20dB. </sub>|
+|   |  | <sub>[manual_speed]</sub>|<sub> 0 </sub>| <sub>Fastest shutter speed of 1/10000</sub> |
+|   |  |  | <sub>... </sub>| <sub>Shutter speeds range from 0 to 21. Numbers 0-21 map to speeds returned by shutterpriname in ini.htm. (See note below)</sub> |
+|   |  |  | <sub>21 |<sub> Slowest shutter speed of 1/1 </sub>|
+|   |  |<sub> [manual_fstop] </sub>|<sub> 0</sub> | <sub>Smallest iris opening of F18 </sub>|
+|   |  |  | <sub>...</sub> | <sub>Iris numbers range from 0 to 14. Numbers match to iris values returned by irismanualname in ini.htm (See note below) </sub>|
+|   |  |  |<sub> 14 </sub>| <sub>Largest iris opening of F1.6</sub> |
