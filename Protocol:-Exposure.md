@@ -28,3 +28,6 @@ Exposure is controlled by one of 5 modes as seen in the table below.  Each mode 
 | <sub> Manual</sub> | <sub>Gain, Iris, Wide dynamic range and Shutter Speed </sub>| <sub>User has complete manual control of exposure. </sub>|
 | <sub> White Board</sub>|<sub> None</sub> |<sub> Settings optimized for an instructor in front of a white board.</sub> |
 | <sub> Smooth Auto |<sub> None |<sub> </sub> |
+
+### Exposure compensation
+Allows user control to brighten and darken an image while using one of the various automatic exposure control modes.
