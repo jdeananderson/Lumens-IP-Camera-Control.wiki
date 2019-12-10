@@ -39,3 +39,14 @@ Allows user control to brighten and darken an image while using one of the vario
 |   |  |<sub> [level] </sub>| <sub>-6</sub> |<sub> Lowest compensation level (darkest) </sub>|
 |   |  |  | <sub>..</sub> | <sub>Levels range from -6 to 5</sub> |
 |   |  |  | <sub>5</sub> | <sub>Highest compensation level (brightest) </sub>|
+
+### Wide dynamic range (WDR)
+Combines multiple frames of video to try and compensate for areas of overexposure and areas of underexposure in the picture.
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+| <sub>  Wide dynamic range (WDR) </sub> | <sub> http://[camera ip]/vb.htm?wdridx=[setting]&_=[UTS]</sub> | <sub> [camera ip] </sub>|  <sub>Camera’s current ip</sub> |  |
+|   |  |  <sub>[UTS] </sub>|  <sub>Current Unix time stamp </sub>|  |
+|   |  |  <sub>[setting] </sub>| <sub> 0 </sub>| <sub> WDR off </sub>|
+|   |  |  | <sub> ... </sub>| <sub> Values range from 0 through 5 </sub>|
+|   |  |  | <sub> 5 </sub>| <sub> Maximum compensation for high contrast lighting conditions.</sub> |
