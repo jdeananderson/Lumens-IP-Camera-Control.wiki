@@ -10,7 +10,7 @@ Turns the audio on the camera on and off
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
 | :--- | :--- | :--- | :--- | :--- |
-|  Sharpness | http://[camera ip]/vb.htm?audioenable=[state]&_=[UTS] | [camera ip] | Camera’s current ip |  |
+|  Audio enable | http://[camera ip]/vb.htm?audioenable=[state]&_=[UTS] | [camera ip] | Camera’s current ip |  |
 |   |  | [UTS] | Current Unix time stamp |  |
 |   |  | [state] | 0 | Audio disabled |
 |   |  |  | 1 | Audio enabled |
