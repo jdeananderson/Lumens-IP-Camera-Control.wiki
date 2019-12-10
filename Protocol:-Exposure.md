@@ -63,3 +63,17 @@ Manually set shutter speed, all other exposure settings are automatic.  User can
 |   |  |  | <sub>21 </sub>| <sub>Slowest shutter speed of 1/1 </sub>|
 #### Notes:
 * Ini.htm:  shutterpriname=1/10000;1/5000;1/3000;1/2500;1/2000;1/1500;1/1000;1/725;1/500;1/350;1/250;1/180;1/120;1/100;1/90;1/60;1/30;1/15;1/8;1/4;1/2;1/1
+
+### Iris Priority
+Manually set Iris, all other exposure settings are automatic.  User can also set exposure compensation, and WDR.
+
+|  **Function** | **Command** | **Variable** | **Values** | **Comments** |
+| :--- | :--- | :--- | :--- | :--- |
+| <sub> Iris Priority</sub> | <sub>http://[camera ip]/vb.htm?irispriidx=[fstop]&_=[UTS] </sub>| <sub>[camera ip] </sub>| <sub>Camera’s current ip </sub>|  |
+|   |  | <sub>[UTS] </sub>| <sub>Current Unix time stamp </sub>|  |
+|   |  | <sub>[fstop] </sub>| <sub>0</sub> | <sub>Smallest iris opening of F18 </sub>|
+|   |  |  | <sub>... </sub>| <sub>Iris priority numbers range from 0 to 14. Numbers match to iris values returned by irispriname in ini.htm</sub> |
+|   |  |  | <sub>14 </sub>| <sub>Largest iris opening of F1.6 </sub>
+#### Notes:
+* Ini.htm: irispriname=F18;F16;F13;F11;F9;F7.8;F6.3;F5.4;F4.5;F3.8;F3.2;F2.7;F2.2;F2;F1.6
+|
