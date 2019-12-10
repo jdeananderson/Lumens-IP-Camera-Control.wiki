@@ -60,3 +60,5 @@ Manually set shutter speed, all other exposure settings are automatic.  User can
 |   |  | <sub>[speed] </sub>| <sub>0</sub> | <sub>Fastest shutter speed of 1/10000 </sub>|
 |   |  |  | <sub>...</sub> | <sub>Shutter speeds range from 0 to 21. Numbers 0-21 map to speeds returned by shutterpriname in ini.htm. (See note below)</sub> |
 |   |  |  | <sub>21 </sub>| <sub>Slowest shutter speed of 1/1 </sub>|
+#### Notes:
+* Ini.htm:  shutterpriname=1/10000;1/5000;1/3000;1/2500;1/2000;1/1500;1/1000;1/725;1/500;1/350;1/250;1/180;1/120;1/100;1/90;1/60;1/30;1/15;1/8;1/4;1/2;1/1
