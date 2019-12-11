@@ -25,3 +25,5 @@ This page serves as an index to find the various Lumens HTTP control commands.  
 [Contrast](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Contrast)<br/>
 [Saturation](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Saturation)<br/>
 [Sharpness](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-picture-settings#Sharpness)<br/>
+##### Audio settings
+[Audio enable](https://github.com/jdeananderson/Lumens-IP-Camera-Control/wiki/Protocol:-audio-settings)
