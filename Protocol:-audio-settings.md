@@ -5,7 +5,7 @@ http://192.168.2.136/vb.htm?encoding=1&samplerate=0&audiomode=0&audioinvolume=9&
 http://192.168.2.136/vb.htm?paratest=reloadflag&_=1575729621067
 http://192.168.2.136/ini.htm
 ```
-### Audio Enable
+### Audio enable
 Turns the audio on the camera on and off
 
 |  **Function** | **Command** | **Variable** | **Values** | **Comments** |
